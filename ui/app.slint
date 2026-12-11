@@ -1031,10 +1031,15 @@ export component AppWindow inherits Window {
                 }
             }
 
+            // Centered in what a side panel (400 + its 20 margin) leaves.
             if !root.has-media: Text {
+                x: 20px;
+                width: parent.width - 40px - (root.tracks-open || root.settings-open || root.queue-open ? 420px : 0px);
                 text: @tr("Drop media here, or press Ctrl + O to open a file");
                 font-size: 14px;
                 color: Theme.fg-a3;
+                horizontal-alignment: center;
+                wrap: word-wrap;
             }
 
             // `visible`, not `if`: Rust sets the flag in BeforeRendering, too

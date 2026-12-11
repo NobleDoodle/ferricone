@@ -11,6 +11,7 @@ use crate::{
     presets::{Filter, MAX_EDGE, Preset, View},
     vlc::Player,
 };
+use crate::i18n::n_;
 use slint::Color;
 
 /// A card row: a slider, a module's switch, an option's switch, or a color.
@@ -410,17 +411,19 @@ pub fn apply(player: &Player, preset: &Preset, module: &str) {
 
 // The picture -------------------------------------------------------------
 
+/// Source text, shown with `i18n::t()`.
 pub const ZOOM: [(&str, f32); 5] = [
-    ("Fit to Window", 0.0),
-    ("1:4 Quarter", 0.25),
-    ("1:2 Half", 0.5),
-    ("1:1 Original", 1.0),
-    ("2:1 Double", 2.0),
+    (n_!("Fit to Window"), 0.0),
+    (n_!("1:4 Quarter"), 0.25),
+    (n_!("1:2 Half"), 0.5),
+    (n_!("1:1 Original"), 1.0),
+    (n_!("2:1 Double"), 2.0),
 ];
 
-/// Aspect ratios and crop shapes, as VLC offers them.
+/// Aspect ratios and crop shapes, as VLC offers them; only "Default" is
+/// translated, shown with `i18n::t()`.
 pub const RATIOS: [&str; 10] = [
-    "Default", "16:9", "4:3", "1:1", "16:10", "2.21:1", "2.35:1", "2.39:1", "5:4", "9:16",
+    n_!("Default"), "16:9", "4:3", "1:1", "16:10", "2.21:1", "2.35:1", "2.39:1", "5:4", "9:16",
 ];
 
 pub fn ratio_index(text: &str) -> usize {

@@ -324,6 +324,10 @@ pub fn connect(app: &AppWindow, session: &Shared) {
         app.set_sleep_options(ModelRc::new(VecModel::from(names)));
         let stereo: Vec<SharedString> = StereoMode::ALL.iter().map(|m| t(m.label()).as_ref().into()).collect();
         app.set_stereo_options(ModelRc::new(VecModel::from(stereo)));
+        let zoom: Vec<SharedString> = video_fx::ZOOM.iter().map(|(n, _)| t(n).as_ref().into()).collect();
+        app.set_zoom_options(ModelRc::new(VecModel::from(zoom)));
+        let ratios: Vec<SharedString> = video_fx::RATIOS.iter().map(|r| t(r).as_ref().into()).collect();
+        app.set_ratio_options(ModelRc::new(VecModel::from(ratios)));
     };
     options(app);
     let (ui, s) = (app.as_weak(), session.clone());
@@ -552,11 +556,6 @@ pub fn connect(app: &AppWindow, session: &Shared) {
 
     // The Video tab: the view is drawn by the window, so changing it only
     // needs the preset saved and shown; the cards' filters run in VLC.
-    let names: Vec<String> = video_fx::ZOOM.iter().map(|(n, _)| (*n).into()).collect();
-    app.set_zoom_options(strings(names));
-    app.set_ratio_options(strings(
-        video_fx::RATIOS.iter().map(|r| (*r).into()).collect(),
-    ));
     let (ui, s) = (app.as_weak(), session.clone());
     app.on_set_flip(move |index| {
         let flip = match index {

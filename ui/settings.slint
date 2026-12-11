@@ -19,7 +19,12 @@ export component Toggle inherits Rectangle {
     in property <bool> enabled: true;
     callback toggled(bool);
 
-    width: 68px;
+    // The label box fits the longer word, so the toggle keeps one width.
+    property <length> box-w: max(33px, max(on-m.preferred-width, off-m.preferred-width) + 8px);
+    on-m := Text { visible: false; text: @tr("ON"); font-size: 12px; }
+    off-m := Text { visible: false; text: @tr("OFF"); font-size: 12px; }
+
+    width: root.box-w + 35px;
     height: 32px;
     border-radius: 6px;
     background: Theme.bg-b2;
@@ -28,7 +33,7 @@ export component Toggle inherits Rectangle {
     Rectangle {
         x: root.on ? 3px : 32px;
         y: 3px;
-        width: 33px;
+        width: root.box-w;
         height: 26px;
         border-radius: 3px;
         background: root.on ? Theme.bg-accent-bright : Theme.bg-a4;
@@ -39,7 +44,7 @@ export component Toggle inherits Rectangle {
         }
     }
     Rectangle {
-        x: root.on ? 39px : 3px;
+        x: root.on ? root.box-w + 6px : 3px;
         y: 3px;
         width: 26px;
         height: 26px;
@@ -497,6 +502,10 @@ component Tab inherits TouchArea {
     in property <IconLayers> icon;
     in property <string> label;
     in property <bool> active;
+    // Icon, gap, label and padding: what the tab needs unclipped.
+    out property <length> natural: 20px + 8px + label-text.preferred-width + 16px;
+    // Short labels stay whole; long ones give up the room.
+    min-width: min(root.natural, 85px);
 
     VerticalLayout {
         padding-top: 14px;
@@ -507,11 +516,13 @@ component Tab inherits TouchArea {
             alignment: center;
             spacing: 8px;
             Icon { icon: root.icon; size: 20px; }
-            Text {
+            label-text := Text {
+                min-width: 0;
                 text: root.label;
                 font-size: 12px;
                 color: root.active || root.has-hover ? Theme.fg-a2 : Theme.fg-a3;
                 vertical-alignment: center;
+                overflow: elide;
             }
         }
         Rectangle {
@@ -650,7 +661,8 @@ export component SettingsPanel inherits Rectangle {
     VerticalLayout {
         spacing: 1px;
 
-        // Tabs: Playback and Subtitles 107.5 wide, Video and Audio 85.
+        // Tabs: Playback and Subtitles 107.5 wide, Video and Audio 85; longer
+        // labels widen a tab, and all shrink (labels elided) to fit the 400.
         Rectangle {
             height: 50px;
             background: Theme.bg-b2;
@@ -658,10 +670,10 @@ export component SettingsPanel inherits Rectangle {
                 padding-left: 6px;
                 padding-right: 6px;
                 spacing: 1px;
-                Tab { width: 107.5px; icon: Icons.playback; label: @tr("Playback"); active: root.tab == SettingsTab.playback; clicked => { root.tab = SettingsTab.playback; } }
-                Tab { width: 85px; icon: Icons.video; label: @tr("Video"); active: root.tab == SettingsTab.video; clicked => { root.tab = SettingsTab.video; } }
-                Tab { width: 85px; icon: Icons.audio; label: @tr("Audio"); active: root.tab == SettingsTab.audio; clicked => { root.tab = SettingsTab.audio; } }
-                Tab { width: 107.5px; icon: Icons.subtitles; label: @tr("Subtitles"); active: root.tab == SettingsTab.subtitles; clicked => { root.tab = SettingsTab.subtitles; } }
+                Tab { preferred-width: max(107.5px, self.natural); horizontal-stretch: 1; icon: Icons.playback; label: @tr("Playback"); active: root.tab == SettingsTab.playback; clicked => { root.tab = SettingsTab.playback; } }
+                Tab { preferred-width: max(85px, self.natural); horizontal-stretch: 1; icon: Icons.video; label: @tr("Video"); active: root.tab == SettingsTab.video; clicked => { root.tab = SettingsTab.video; } }
+                Tab { preferred-width: max(85px, self.natural); horizontal-stretch: 1; icon: Icons.audio; label: @tr("Audio"); active: root.tab == SettingsTab.audio; clicked => { root.tab = SettingsTab.audio; } }
+                Tab { preferred-width: max(107.5px, self.natural); horizontal-stretch: 1; icon: Icons.subtitles; label: @tr("Subtitles"); active: root.tab == SettingsTab.subtitles; clicked => { root.tab = SettingsTab.subtitles; } }
             }
         }
 
