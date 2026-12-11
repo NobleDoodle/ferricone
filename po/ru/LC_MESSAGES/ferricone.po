@@ -1,0 +1,2548 @@
+# Ferricone's translation template, made by scripts/i18n.py extract: don't edit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferricone\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Russian translation\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"X-Language-Name: Русский\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: ui/about.slint:52 ui/app.slint:557
+msgid "About Ferricone"
+msgstr "О программе Ferricone"
+
+#: ui/about.slint:80 ui/app.slint:483 ui/app.slint:1180
+msgid "Ferricone Player"
+msgstr "Медиаплеер Ferricone"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/about.slint:87
+msgid "Version {}"
+msgstr "Версия {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/about.slint:93
+msgid "Plays with libVLC {}, with an interface in Rust and Slint."
+msgstr "Работает на libVLC {}, интерфейс создан на Rust и Slint."
+
+#: ui/about.slint:100
+msgid "Free software under the GNU General Public License, version 3 or later."
+msgstr "Свободное программное обеспечение по лицензии GNU General Public License версии 3 или более поздней."
+
+#: ui/about.slint:109
+msgid "Website"
+msgstr "Веб-сайт"
+
+#: ui/about.slint:110
+msgid "Source Code"
+msgstr "Исходный код"
+
+#: ui/about.slint:111
+msgid "Report a Problem"
+msgstr "Сообщить об ошибке"
+
+#: ui/about.slint:115
+msgid ""
+"Interface design: “VLC Redesign” by Juxtopposed, from the Figma Community, "
+"under CC BY 4.0."
+msgstr "Дизайн интерфейса: «VLC Redesign» от Juxtopposed из сообщества Figma, лицензия CC BY 4.0."
+
+#: ui/about.slint:122
+msgid ""
+"VLC and the VLC cone are trademarks of VideoLAN. Ferricone is not made or "
+"endorsed by VideoLAN."
+msgstr "VLC и логотип VLC в виде конуса являются товарными знаками VideoLAN. Ferricone не разработан и не одобрен VideoLAN."
+
+#: ui/about.slint:136
+msgid "Close"
+msgstr "Закрыть"
+
+#: ui/addsubs.slint:82 ui/settings.slint:943 src/library/menu.rs:180
+msgid "Add Subtitles"
+msgstr "Добавить субтитры"
+
+#: ui/addsubs.slint:109
+msgid "To This File"
+msgstr "К этому файлу"
+
+#: ui/addsubs.slint:109
+msgid "To This Folder"
+msgstr "В эту папку"
+
+#: ui/addsubs.slint:116
+msgid "From Computer"
+msgstr "С компьютера"
+
+#: ui/addsubs.slint:116
+msgid "From OpenSubtitles"
+msgstr "Из OpenSubtitles"
+
+#: ui/addsubs.slint:134
+msgid "Look Elsewhere"
+msgstr "Искать в другом месте"
+
+#: ui/addsubs.slint:134 ui/onboarding.slint:367 src/preferences.rs:564
+msgid "Browse"
+msgstr "Обзор"
+
+#: ui/addsubs.slint:165 ui/library.slint:303 ui/library.slint:711
+#: ui/preferences.slint:326
+msgid "Search"
+msgstr "Поиск"
+
+#: ui/addsubs.slint:282 ui/dialogs.slint:188 ui/dialogs.slint:411
+#: ui/pickers.slint:181 ui/shortcuts.slint:232
+msgid "Cancel"
+msgstr "Отмена"
+
+#: ui/addsubs.slint:285
+msgid "Working…"
+msgstr "Выполняется…"
+
+#: ui/addsubs.slint:285 src/update.rs:670
+msgid "Download"
+msgstr "Скачать"
+
+#: ui/addsubs.slint:285 ui/dialogs.slint:193 ui/dialogs.slint:416
+#: ui/shortcuts.slint:235
+msgid "Save"
+msgstr "Сохранить"
+
+#: ui/app.slint:519
+msgid "Pause"
+msgstr "Пауза"
+
+#: ui/app.slint:519 src/library/menu.rs:145 src/library/menu.rs:173
+#: src/library/menu.rs:183 src/library/menu.rs:193
+msgid "Play"
+msgstr "Воспроизвести"
+
+#: ui/app.slint:519 ui/keys.slint:9 src/shortcuts.rs:72
+msgid "Space"
+msgstr "Space"
+
+#: ui/app.slint:520 ui/onboarding.slint:461 src/preferences.rs:404
+#: src/shortcuts.rs:28
+msgid "Stop"
+msgstr "Остановить"
+
+#: ui/app.slint:521
+msgid "Previous Item"
+msgstr "Предыдущий элемент"
+
+#: ui/app.slint:522
+msgid "Next Item"
+msgstr "Следующий элемент"
+
+#: ui/app.slint:523
+msgid "Stop Recording"
+msgstr "Остановить запись"
+
+#: ui/app.slint:523 ui/onboarding.slint:466 ui/onboarding.slint:475
+#: src/shortcuts.rs:35
+msgid "Record"
+msgstr "Запись"
+
+#: ui/app.slint:524
+msgid "Show UI"
+msgstr "Показать интерфейс"
+
+#: ui/app.slint:524
+msgid "Hide UI"
+msgstr "Скрыть интерфейс"
+
+#: ui/app.slint:524 ui/app.slint:827 src/shortcuts.rs:52
+msgid "Ctrl + \\"
+msgstr "Ctrl + \\"
+
+#: ui/app.slint:525 ui/preferences.slint:370 ui/settings.slint:661
+#: src/preferences.rs:24 src/shortcuts.rs:27 src/shortcuts.rs:28
+#: src/shortcuts.rs:29 src/shortcuts.rs:30 src/shortcuts.rs:31
+#: src/shortcuts.rs:32 src/shortcuts.rs:33 src/shortcuts.rs:34
+#: src/shortcuts.rs:35
+msgid "Playback"
+msgstr "Воспроизведение"
+
+#: ui/app.slint:526 ui/panels.slint:148 ui/preferences.slint:371
+#: ui/settings.slint:662 src/preferences.rs:25
+msgid "Video"
+msgstr "Видео"
+
+#: ui/app.slint:527 ui/panels.slint:149 ui/preferences.slint:372
+#: ui/settings.slint:663 src/preferences.rs:26
+msgid "Audio"
+msgstr "Аудио"
+
+#: ui/app.slint:528
+msgid "Subtitle"
+msgstr "Субтитры"
+
+#: ui/app.slint:529
+msgid "More Settings"
+msgstr "Дополнительные настройки"
+
+#: ui/app.slint:530 src/library/menu.rs:414
+msgid "Playlist"
+msgstr "Плейлист"
+
+#: ui/app.slint:531
+msgid "Open Media"
+msgstr "Открыть медиафайл"
+
+#: ui/app.slint:532 src/preferences.rs:404 src/shortcuts.rs:58
+msgid "Quit"
+msgstr "Выход"
+
+#: ui/app.slint:532 src/shortcuts.rs:58
+msgid "Ctrl + Q"
+msgstr "Ctrl + Q"
+
+#: ui/app.slint:536 ui/app.slint:545 src/open.rs:154
+msgid "Open File(s)"
+msgstr "Открыть файл(ы)"
+
+#: ui/app.slint:536 ui/app.slint:545 src/shortcuts.rs:53
+msgid "Ctrl + O"
+msgstr "Ctrl + O"
+
+#: ui/app.slint:537 ui/app.slint:546 src/open.rs:172
+msgid "Open Folder"
+msgstr "Открыть папку"
+
+#: ui/app.slint:537 ui/app.slint:546 src/shortcuts.rs:54
+msgid "Ctrl + F"
+msgstr "Ctrl + F"
+
+#: ui/app.slint:538 ui/app.slint:547 ui/dialogs.slint:67
+msgid "Open Network Stream"
+msgstr "Открыть сетевой поток"
+
+#: ui/app.slint:538 ui/app.slint:547 src/shortcuts.rs:55
+msgid "Ctrl + N"
+msgstr "Ctrl + N"
+
+#: ui/app.slint:539 ui/app.slint:548
+msgid "Open Disc"
+msgstr "Открыть диск"
+
+#: ui/app.slint:539 ui/app.slint:548
+msgid "Ctrl + D"
+msgstr "Ctrl + D"
+
+#: ui/app.slint:540 ui/app.slint:549
+msgid "Open Capture Device"
+msgstr "Открыть устройство захвата"
+
+#: ui/app.slint:540 ui/app.slint:549
+msgid "Ctrl + C"
+msgstr "Ctrl + C"
+
+#: ui/app.slint:541 ui/app.slint:550 src/library/menu.rs:153
+msgid "Convert"
+msgstr "Преобразовать"
+
+#: ui/app.slint:541 ui/app.slint:550
+msgid "Ctrl + R"
+msgstr "Ctrl + R"
+
+#: ui/app.slint:542 ui/app.slint:551
+msgid "Open Recent"
+msgstr "Открыть недавние"
+
+#: ui/app.slint:552
+msgid "Profile (Movies)"
+msgstr "Профиль (фильмы)"
+
+#: ui/app.slint:553 ui/shortcuts.slint:120
+msgid "Keyboard Shortcuts"
+msgstr "Горячие клавиши"
+
+#: ui/app.slint:554 ui/settings.slint:992 src/preferences.rs:217
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: ui/app.slint:555
+msgid "Customize Player"
+msgstr "Настроить плеер"
+
+#: ui/app.slint:556 src/shortcuts.rs:57
+msgid "Settings"
+msgstr "Настройки"
+
+#: ui/app.slint:556 src/shortcuts.rs:57
+msgid "Ctrl + P"
+msgstr "Ctrl + P"
+
+#: ui/app.slint:557
+msgid "Shift + F1"
+msgstr "Shift + F1"
+
+#: ui/app.slint:558
+msgid "Show Introduction"
+msgstr "Показать введение"
+
+#: ui/app.slint:598
+msgid "Muted"
+msgstr "Звук выключен"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:600
+msgid "Volume {} %"
+msgstr "Громкость: {} %"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:608
+msgid "Audio track: {}"
+msgstr "Аудиодорожка: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:610
+msgid "Subtitles: {}"
+msgstr "Субтитры: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:782
+msgid "{} at {}"
+msgstr "{} в {}"
+
+#: ui/app.slint:782 src/shortcuts.rs:56
+msgid "Ctrl + B"
+msgstr "Ctrl + B"
+
+#: ui/app.slint:827
+msgid "Interface hidden"
+msgstr "Интерфейс скрыт"
+
+#: ui/app.slint:827
+msgid "Interface shown"
+msgstr "Интерфейс показан"
+
+#: ui/app.slint:848
+msgid "Paused"
+msgstr "Приостановлено"
+
+#: ui/app.slint:848
+msgid "Playing"
+msgstr "Воспроизведение"
+
+#: ui/app.slint:853
+msgid "Back 10 s"
+msgstr "Назад на 10 с"
+
+#: ui/app.slint:854
+msgid "Forward 10 s"
+msgstr "Вперёд на 10 с"
+
+#: ui/app.slint:860
+msgid "Fullscreen"
+msgstr "Полный экран"
+
+#: ui/app.slint:860 ui/app.slint:928
+msgid "Windowed"
+msgstr "В окне"
+
+#: ui/app.slint:876
+msgid "Stopped"
+msgstr "Остановлено"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:884
+msgid "Previous: {}"
+msgstr "Предыдущий: {}"
+
+#: ui/app.slint:884
+msgid "From the start"
+msgstr "С начала"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:892
+msgid "Next: {}"
+msgstr "Следующий: {}"
+
+#: ui/app.slint:892
+msgid "Last item in the queue"
+msgstr "Последний элемент в очереди"
+
+#: ui/app.slint:898
+msgid "Recording stopped"
+msgstr "Запись остановлена"
+
+#: ui/app.slint:898 ui/preferences.slint:378 src/preferences.rs:31
+#: src/preferences.rs:49 src/preferences.rs:552
+msgid "Recording"
+msgstr "Запись"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:912
+msgid "Continuing from {}"
+msgstr "Продолжение с {}"
+
+#: ui/app.slint:912 src/shortcuts.rs:51
+msgid "Enter"
+msgstr "Enter"
+
+#: ui/app.slint:928 src/shortcuts.rs:50
+msgid "Esc"
+msgstr "Esc"
+
+#: ui/app.slint:1035
+msgid "Drop media here, or press Ctrl + O to open a file"
+msgstr "Перетащите сюда медиафайл или нажмите Ctrl + O, чтобы открыть файл"
+
+#: ui/app.slint:1045
+msgid ""
+"Can't show the picture: video output failed to start.\n"
+"Sound keeps playing. For details, turn on Settings › General › Save a log."
+msgstr ""
+"Не удалось показать изображение: не удалось запустить видеовывод.\n"
+"Звук продолжает воспроизводиться. Чтобы узнать подробности, включите «Настройки › Общие › Сохранять журнал»."
+
+#: ui/app.slint:1412
+msgid "Repeat off"
+msgstr "Повтор выключен"
+
+#: ui/app.slint:1412
+msgid "Repeat all"
+msgstr "Повторять всё"
+
+#: ui/app.slint:1412
+msgid "Repeat this item"
+msgstr "Повторять этот элемент"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:1446
+msgid "You already watched till {}."
+msgstr "Вы уже просмотрели до {}."
+
+#: ui/app.slint:1447 src/library.rs:799
+msgid "Continue Watching"
+msgstr "Продолжить просмотр"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:1458
+msgid "Up next: {} · in {} s"
+msgstr "Далее: {} · через {} с"
+
+#: ui/app.slint:1459
+msgid "Play Now"
+msgstr "Воспроизвести сейчас"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/app.slint:1603
+msgid "Saved playlist “{}”"
+msgstr "Плейлист «{}» сохранён"
+
+#: ui/app.slint:1605
+msgid "Couldn't save the playlist"
+msgstr "Не удалось сохранить плейлист"
+
+#: ui/dialogs.slint:90
+msgid "Network URL"
+msgstr "Сетевой URL"
+
+#: ui/dialogs.slint:91
+msgid "You can enter multiple links to load, one per line."
+msgstr "Можно указать несколько ссылок для загрузки — по одной на строку."
+
+#: ui/dialogs.slint:135
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "например, https://www.example.com/stream.avi"
+
+#: ui/dialogs.slint:144
+msgid "Playlist Name (optional)"
+msgstr "Название плейлиста (необязательно)"
+
+#: ui/dialogs.slint:145
+msgid "The playlist will be saved and displayed with this title."
+msgstr "Плейлист будет сохранён и отображён под этим названием."
+
+#: ui/dialogs.slint:175
+msgid "e.g., Favorite TV Channels"
+msgstr "например, Любимые телеканалы"
+
+#: ui/dialogs.slint:193 src/preferences.rs:213 src/preferences.rs:256
+#: src/preferences.rs:436 src/preferences.rs:445 src/preferences.rs:453
+#: src/preferences.rs:496
+msgid "Open"
+msgstr "Открыть"
+
+#: ui/dialogs.slint:261
+msgid "New Playlist"
+msgstr "Новый плейлист"
+
+#: ui/dialogs.slint:288
+msgid "Playlist Details"
+msgstr "Сведения о плейлисте"
+
+#: ui/dialogs.slint:289
+msgid "The playlist will be saved and shown in the right-click menu."
+msgstr "Плейлист будет сохранён и появится в контекстном меню."
+
+#: ui/dialogs.slint:321
+msgid "e.g., Favorite Videos"
+msgstr "например, Любимые видео"
+
+#: ui/dialogs.slint:359
+msgid "Select Files"
+msgstr "Выбрать файлы"
+
+#: ui/dialogs.slint:360
+msgid "These files will be added to the playlist."
+msgstr "Эти файлы будут добавлены в плейлист."
+
+#: ui/dialogs.slint:375
+msgid "Drag files into the box or click here to add them."
+msgstr "Перетащите файлы в область или нажмите здесь, чтобы добавить их."
+
+#: ui/library.slint:597 src/library.rs:1065 src/shortcuts.rs:82
+msgid "Home"
+msgstr "Главная"
+
+#: ui/library.slint:600 src/library.rs:1098
+msgid "Videos"
+msgstr "Видео"
+
+#: ui/library.slint:605 src/library.rs:1084 src/library.rs:1088
+#: src/library.rs:1099
+msgid "Music"
+msgstr "Музыка"
+
+#: ui/library.slint:608 ui/preferences.slint:376 src/library.rs:1066
+#: src/library.rs:1068 src/library.rs:1073 src/preferences.rs:29
+#: src/preferences.rs:47 src/preferences.rs:348
+msgid "Network"
+msgstr "Сеть"
+
+#: ui/library.slint:609 src/library.rs:807 src/library.rs:1077
+#: src/library.rs:1079 src/open.rs:156 src/open.rs:277
+msgid "Playlists"
+msgstr "Плейлисты"
+
+#: ui/library.slint:610 src/library.rs:1076
+msgid "Recent"
+msgstr "Недавние"
+
+#: ui/library.slint:611
+msgid "Add item"
+msgstr "Добавить элемент"
+
+#: ui/library.slint:676
+msgid "Grid View"
+msgstr "В виде сетки"
+
+#: ui/library.slint:676
+msgid "List View"
+msgstr "В виде списка"
+
+#: ui/onboarding.slint:319
+msgid "Welcome to Ferricone!"
+msgstr "Добро пожаловать в Ferricone!"
+
+#: ui/onboarding.slint:329
+msgid ""
+"Ferricone is a free, open media player built on VLC's engine. It plays most "
+"video and audio files, network streams and subtitles, and keeps your library "
+"close at hand."
+msgstr "Ferricone — бесплатный медиаплеер с открытым исходным кодом, созданный на базе движка VLC. Он воспроизводит большинство видео- и аудиофайлов, сетевые потоки и субтитры, а ваша медиатека всегда под рукой."
+
+#: ui/onboarding.slint:343
+msgid "Choose a Media Folder to get started with"
+msgstr "Для начала выберите папку с медиафайлами"
+
+#: ui/onboarding.slint:356
+msgid "No folder: add one later from the library"
+msgstr "Без папки: её можно добавить позже из медиатеки"
+
+#: ui/onboarding.slint:380
+msgid "Select your preferred theme and color."
+msgstr "Выберите тему и цвет оформления."
+
+#: ui/onboarding.slint:391 src/preferences.rs:167
+msgid "Light"
+msgstr "Светлая"
+
+#: ui/onboarding.slint:398 src/preferences.rs:167
+msgid "Dark"
+msgstr "Тёмная"
+
+#: ui/onboarding.slint:405 ui/preferences.slint:375 src/preferences.rs:167
+#: src/preferences.rs:177
+msgid "System"
+msgstr "Системная"
+
+#: ui/onboarding.slint:421 src/preferences.rs:157
+msgid "Use Omarchy theme colors"
+msgstr "Использовать цвета темы Omarchy"
+
+#: ui/onboarding.slint:423
+msgid "Colors follow your Omarchy theme"
+msgstr "Цвета соответствуют теме Omarchy"
+
+#: ui/onboarding.slint:423
+msgid "Pick a theme and color here instead"
+msgstr "Вместо этого выберите тему и цвет здесь"
+
+#: ui/onboarding.slint:444
+msgid "Learn the basic keyboard shortcuts."
+msgstr "Познакомьтесь с основными сочетаниями клавиш."
+
+#: ui/onboarding.slint:456
+msgid "Play / Pause"
+msgstr "Воспроизведение / пауза"
+
+#: ui/onboarding.slint:457
+msgid "Seek Backward / Forward"
+msgstr "Перемотка назад / вперёд"
+
+#: ui/onboarding.slint:458
+msgid "Previous / Next Item"
+msgstr "Предыдущий / следующий элемент"
+
+#: ui/onboarding.slint:459
+msgid "Cycle Subtitle Track"
+msgstr "Переключить дорожку субтитров"
+
+#: ui/onboarding.slint:460
+msgid "Cycle Audio Track"
+msgstr "Переключить аудиодорожку"
+
+#: ui/onboarding.slint:462 ui/onboarding.slint:471
+msgid "Toggle Fullscreen"
+msgstr "Переключить полноэкранный режим"
+
+#: ui/onboarding.slint:463 ui/onboarding.slint:472
+msgid "Increase / Decrease Volume"
+msgstr "Увеличить / уменьшить громкость"
+
+#: ui/onboarding.slint:464 ui/onboarding.slint:473 src/shortcuts.rs:39
+msgid "Mute"
+msgstr "Без звука"
+
+#: ui/onboarding.slint:465 ui/onboarding.slint:474
+msgid "Slower / Faster"
+msgstr "Медленнее / быстрее"
+
+#: ui/onboarding.slint:467 ui/onboarding.slint:476
+msgid "Hide the Interface"
+msgstr "Скрыть интерфейс"
+
+#: ui/onboarding.slint:467 ui/onboarding.slint:476
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: ui/onboarding.slint:535
+msgid "Find more in the right-click and ⋯ menus."
+msgstr "Другие команды доступны в контекстном меню и меню ⋯."
+
+#: ui/onboarding.slint:545
+msgid "Back"
+msgstr "Назад"
+
+#: ui/onboarding.slint:553
+msgid "Done"
+msgstr "Готово"
+
+#: ui/onboarding.slint:553
+msgid "Finish"
+msgstr "Завершить"
+
+#: ui/onboarding.slint:553
+msgid "Next"
+msgstr "Далее"
+
+#: ui/panels.slint:150 ui/preferences.slint:373 ui/settings.slint:664
+#: src/addsubs.rs:684 src/preferences.rs:27
+msgid "Subtitles"
+msgstr "Субтитры"
+
+#: ui/panels.slint:159
+msgid "Embedded Tracks"
+msgstr "Встроенные дорожки"
+
+#: ui/panels.slint:171
+msgid "Output Device"
+msgstr "Устройство вывода"
+
+#: ui/panels.slint:191
+msgid "Show Preferences"
+msgstr "Показать настройки"
+
+#: ui/panels.slint:329
+msgid "Queue"
+msgstr "Очередь"
+
+#: ui/panels.slint:330
+msgid "Bookmarks"
+msgstr "Закладки"
+
+#: ui/panels.slint:331
+msgid "Chapters"
+msgstr "Главы"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/panels.slint:436
+msgid "{n} Bookmark"
+msgid_plural "{n} Bookmarks"
+msgstr[0] "{n} закладка"
+msgstr[1] "{n} закладки"
+msgstr[2] "{n} закладок"
+
+#: ui/panels.slint:482
+msgid "Ctrl + B marks the moment playing."
+msgstr "Нажмите Ctrl + B, чтобы добавить закладку в текущий момент."
+
+#: ui/panels.slint:528
+msgid "This item has no chapters."
+msgstr "У этого элемента нет глав."
+
+#: ui/pickers.slint:184
+msgid "Select Color"
+msgstr "Выбрать цвет"
+
+#: ui/pickers.slint:191
+msgid "Select"
+msgstr "Выбрать"
+
+#: ui/pickers.slint:194
+msgid "Grid"
+msgstr "Сетка"
+
+#: ui/pickers.slint:194
+msgid "Spectrum"
+msgstr "Спектр"
+
+#: ui/pickers.slint:222
+msgid "Custom"
+msgstr "Пользовательский"
+
+#: ui/pickers.slint:372
+msgid "Opacity"
+msgstr "Непрозрачность"
+
+#. Keep each {} or {n}: it stands for a value.
+#: ui/pickers.slint:402
+msgid "{} %"
+msgstr "{} %"
+
+#: ui/pickers.slint:531
+msgid "Search fonts"
+msgstr "Поиск шрифтов"
+
+#: ui/pickers.slint:562
+msgid "Aa"
+msgstr "Aa"
+
+#: ui/pickers.slint:574
+msgid "No installed family matches; Enter uses the name as typed."
+msgstr "Подходящего установленного семейства шрифтов нет; нажатие Enter использует введённое название."
+
+#: ui/preferences.slint:364
+msgid "App"
+msgstr "Приложение"
+
+#: ui/preferences.slint:365 src/preferences.rs:20
+msgid "General"
+msgstr "Общие"
+
+#: ui/preferences.slint:366 src/preferences.rs:21
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: ui/preferences.slint:367 src/preferences.rs:22
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+#: ui/preferences.slint:368 src/preferences.rs:23 src/preferences.rs:41
+msgid "Controls"
+msgstr "Управление"
+
+#: ui/preferences.slint:369
+msgid "Media"
+msgstr "Медиафайлы"
+
+#: ui/preferences.slint:374 src/preferences.rs:28 src/preferences.rs:46
+msgid "Library"
+msgstr "Медиатека"
+
+#: ui/preferences.slint:377 src/preferences.rs:30 src/preferences.rs:48
+msgid "Performance"
+msgstr "Производительность"
+
+#: ui/preferences.slint:379 src/preferences.rs:32 src/preferences.rs:50
+msgid "Extensions"
+msgstr "Расширения"
+
+#: ui/preferences.slint:397
+msgid "No setting matches."
+msgstr "Подходящих настроек нет."
+
+#: ui/preferences.slint:430
+msgid "Advanced Options"
+msgstr "Дополнительные параметры"
+
+#: ui/settings.slint:36
+msgid "ON"
+msgstr "ВКЛ."
+
+#: ui/settings.slint:36
+msgid "OFF"
+msgstr "ВЫКЛ."
+
+#: ui/settings.slint:386
+msgid "Collapse Settings"
+msgstr "Свернуть настройки"
+
+#: ui/settings.slint:386
+msgid "Expand Settings"
+msgstr "Развернуть настройки"
+
+#: ui/settings.slint:637
+msgid "-10 s"
+msgstr "-10 s"
+
+#: ui/settings.slint:637 src/preferences.rs:295
+msgid "0 s"
+msgstr "0 s"
+
+#: ui/settings.slint:637
+msgid "+10 s"
+msgstr "+10 s"
+
+#: ui/settings.slint:681
+msgid "Show Subtitle Timeline on Seekbar"
+msgstr "Показывать шкалу субтитров на полосе перемотки"
+
+#: ui/settings.slint:688
+msgid "Adjust Subtitle Timing on Seekbar"
+msgstr "Настраивать синхронизацию субтитров на полосе перемотки"
+
+#: ui/settings.slint:689
+msgid "Zooms in; drag a line to shift the subtitles"
+msgstr "Увеличивает шкалу; перетащите линию, чтобы сдвинуть субтитры"
+
+#: ui/settings.slint:696
+msgid "Show Statistics"
+msgstr "Показывать статистику"
+
+#: ui/settings.slint:703
+msgid "Sleep Timer"
+msgstr "Таймер сна"
+
+#: ui/settings.slint:714
+msgid "Speed"
+msgstr "Скорость"
+
+#: ui/settings.slint:715
+msgid "[ and ] step it"
+msgstr "Клавиши [ и ] изменяют скорость"
+
+#: ui/settings.slint:737
+msgid "Play On"
+msgstr "Воспроизводить на"
+
+#: ui/settings.slint:740
+msgid "Device"
+msgstr "Устройство"
+
+#: ui/settings.slint:741
+msgid "Looking for devices on the network…"
+msgstr "Поиск устройств в сети…"
+
+#: ui/settings.slint:741
+msgid "Chromecast and other devices found nearby"
+msgstr "Рядом обнаружены Chromecast и другие устройства"
+
+#: ui/settings.slint:752 ui/settings.slint:824 ui/settings.slint:960
+msgid "Defaults"
+msgstr "По умолчанию"
+
+#: ui/settings.slint:755
+msgid "Flip"
+msgstr "Отразить"
+
+#: ui/settings.slint:757 ui/shortcuts.slint:37 src/addsubs.rs:347
+#: src/controls.rs:586 src/controls.rs:667 src/settings.rs:118
+msgid "None"
+msgstr "Нет"
+
+#: ui/settings.slint:757
+msgid "Horizontal"
+msgstr "По горизонтали"
+
+#: ui/settings.slint:757
+msgid "Vertical"
+msgstr "По вертикали"
+
+#: ui/settings.slint:762
+msgid "Rotate"
+msgstr "Поворот"
+
+#: ui/settings.slint:769
+msgid "Zoom"
+msgstr "Масштаб"
+
+#: ui/settings.slint:773
+msgid "Aspect Ratio"
+msgstr "Соотношение сторон"
+
+#: ui/settings.slint:777 ui/settings.slint:802
+msgid "Crop"
+msgstr "Обрезка"
+
+#: ui/settings.slint:782 ui/settings.slint:864
+msgid "Filters"
+msgstr "Фильтры"
+
+#: ui/settings.slint:786
+msgid ""
+"Essential and Colors run on the processor, so very large video may stutter "
+"while they are on."
+msgstr "Фильтры «Основные» и «Цвета» обрабатываются процессором, поэтому при их включении видео очень высокого разрешения может воспроизводиться с рывками."
+
+#: ui/settings.slint:791
+msgid "Essential"
+msgstr "Основные"
+
+#: ui/settings.slint:812
+msgid "Colors"
+msgstr "Цвета"
+
+#: ui/settings.slint:827
+msgid "Audio Track"
+msgstr "Аудиодорожка"
+
+#: ui/settings.slint:828 ui/settings.slint:964
+msgid "For items opened next"
+msgstr "Для следующих открываемых элементов"
+
+#: ui/settings.slint:832
+msgid "Audio Language"
+msgstr "Язык аудио"
+
+#: ui/settings.slint:833 ui/settings.slint:969
+msgid "A code or name, e.g. en, English"
+msgstr "Код или название, например en, English"
+
+#: ui/settings.slint:837
+msgid "Stereo Mode"
+msgstr "Режим стерео"
+
+#: ui/settings.slint:846 ui/settings.slint:974
+msgid "Synchronization"
+msgstr "Синхронизация"
+
+#: ui/settings.slint:849
+msgid "Audio Track Delay"
+msgstr "Задержка аудиодорожки"
+
+#: ui/settings.slint:850
+msgid "J and K step it by 50 ms"
+msgstr "Клавиши J и K изменяют значение на 50 мс"
+
+#: ui/settings.slint:867
+msgid "Equalizer"
+msgstr "Эквалайзер"
+
+#: ui/settings.slint:879
+msgid "2 Pass"
+msgstr "Двойная обработка"
+
+#: ui/settings.slint:880
+msgid "Filters twice, for a stronger effect"
+msgstr "Применяет фильтры дважды для усиления эффекта"
+
+#: ui/settings.slint:892
+msgid "Compressor"
+msgstr "Компрессор"
+
+#: ui/settings.slint:904
+msgid "Spatializer"
+msgstr "Пространственный звук"
+
+#: ui/settings.slint:916
+msgid "Stereo Widener"
+msgstr "Расширение стереобазы"
+
+#: ui/settings.slint:927
+msgid "Adjust Pitch"
+msgstr "Изменить высоту тона"
+
+#: ui/settings.slint:940
+msgid "Subtitle Files"
+msgstr "Файлы субтитров"
+
+#: ui/settings.slint:944
+msgid "Files for this video, or matched for its whole folder"
+msgstr "Файлы для этого видео или для всей папки"
+
+#: ui/settings.slint:951
+msgid "Add…"
+msgstr "Добавить…"
+
+#: ui/settings.slint:963
+msgid "Subtitle Track"
+msgstr "Дорожка субтитров"
+
+#: ui/settings.slint:968
+msgid "Subtitle Language"
+msgstr "Язык субтитров"
+
+#: ui/settings.slint:977
+msgid "Subtitle Track Delay"
+msgstr "Задержка дорожки субтитров"
+
+#: ui/settings.slint:978
+msgid "G and H step it by 50 ms"
+msgstr "Клавиши G и H изменяют значение на 50 мс"
+
+#: ui/settings.slint:995
+msgid "Changes show from the next subtitle line."
+msgstr "Изменения вступят в силу со следующей строки субтитров."
+
+#: ui/settings.slint:1001
+msgid "Subtitle Font"
+msgstr "Шрифт субтитров"
+
+#: ui/settings.slint:1002
+msgid "Type to search the installed fonts"
+msgstr "Введите название для поиска установленных шрифтов"
+
+#: ui/settings.slint:1006
+msgid "Text Color"
+msgstr "Цвет текста"
+
+#: ui/settings.slint:1010
+msgid "Outline Color"
+msgstr "Цвет обводки"
+
+#: ui/settings.slint:1014
+msgid "Subtitle Offset"
+msgstr "Смещение субтитров"
+
+#: ui/settings.slint:1015
+msgid "Pixels up from the bottom"
+msgstr "В пикселях от нижнего края"
+
+#: ui/settings.slint:1019
+msgid "Font Size"
+msgstr "Размер шрифта"
+
+#: ui/settings.slint:1028
+msgid "Outline Thickness"
+msgstr "Толщина обводки"
+
+#: ui/settings.slint:1037
+msgid "Background Opacity"
+msgstr "Непрозрачность фона"
+
+#: ui/settings.slint:1073
+msgid "Open Advanced Settings"
+msgstr "Открыть расширенные настройки"
+
+#: ui/shortcuts.slint:37
+msgid "Press a key…"
+msgstr "Нажмите клавишу…"
+
+#: ui/shortcuts.slint:161
+msgid "Search Keyboard Shortcuts…"
+msgstr "Поиск сочетаний клавиш…"
+
+#: ui/shortcuts.slint:176
+msgid "Action"
+msgstr "Действие"
+
+#: ui/shortcuts.slint:177
+msgid "Hotkey"
+msgstr "Сочетание клавиш"
+
+#: ui/shortcuts.slint:233
+msgid "Reset to Defaults"
+msgstr "Сбросить настройки"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/addsubs.rs:376
+msgid "{n} download"
+msgid_plural "{n} downloads"
+msgstr[0] "{n} загрузка"
+msgstr[1] "{n} загрузки"
+msgstr[2] "{n} загрузок"
+
+#: src/addsubs.rs:378
+msgid "made for this file"
+msgstr "для этого файла"
+
+#: src/addsubs.rs:391
+msgid "Search to see subtitles from opensubtitles.com."
+msgstr "Выполните поиск, чтобы найти субтитры на opensubtitles.com."
+
+#: src/addsubs.rs:393
+msgid "No subtitle files here. Browse to look in another folder or pick files."
+msgstr "Здесь нет файлов субтитров. Откройте другую папку или выберите файлы вручную."
+
+#: src/addsubs.rs:555
+msgid "Searching OpenSubtitles…"
+msgstr "Поиск на OpenSubtitles…"
+
+#: src/addsubs.rs:574
+msgid "OpenSubtitles found nothing; try other words or another language."
+msgstr "OpenSubtitles ничего не найдено. Попробуйте изменить запрос или выбрать другой язык."
+
+#: src/addsubs.rs:607
+msgid "Downloading…"
+msgstr "Загрузка…"
+
+#: src/addsubs.rs:623 src/library.rs:371 src/playlists.rs:87
+msgid "there is no data folder"
+msgstr "папка данных отсутствует"
+
+#: src/addsubs.rs:679
+msgid "Look for Subtitles In"
+msgstr "Искать субтитры в"
+
+#: src/addsubs.rs:683
+msgid "Choose Subtitle Files"
+msgstr "Выбрать файлы субтитров"
+
+#: src/cast.rs:31
+msgid "This Device"
+msgstr "Это устройство"
+
+#: src/intro.rs:33
+msgid "Choose a Media Folder"
+msgstr "Выбрать папку с медиафайлами"
+
+#: src/library/menu.rs:140 src/library/menu.rs:220 src/open.rs:231
+msgid "Add to Playlist"
+msgstr "Добавить в плейлист"
+
+#: src/library/menu.rs:147
+msgid "Mark as Unwatched"
+msgstr "Отметить как непросмотренное"
+
+#: src/library/menu.rs:149
+msgid "Mark as Watched"
+msgstr "Отметить как просмотренное"
+
+#: src/library/menu.rs:151 src/library/menu.rs:184
+msgid "Favorite"
+msgstr "В избранное"
+
+#: src/library/menu.rs:152
+msgid "Stream"
+msgstr "Поток"
+
+#: src/library/menu.rs:154 src/library/menu.rs:177 src/library/menu.rs:187
+#: src/library/menu.rs:194 src/library/menu.rs:219 src/open.rs:185
+msgid "Add to Queue"
+msgstr "Добавить в очередь"
+
+#: src/library/menu.rs:158 src/library/menu.rs:179 src/library/menu.rs:234
+msgid "Show in File Explorer"
+msgstr "Показать в файловом менеджере"
+
+#: src/library/menu.rs:162
+msgid "Go to Source"
+msgstr "Перейти к источнику"
+
+#: src/library/menu.rs:167 src/library/menu.rs:189
+msgid "Add Audio Tracks"
+msgstr "Добавить аудиодорожки"
+
+#: src/library/menu.rs:168 src/library/menu.rs:190
+msgid "Properties & Metadata"
+msgstr "Свойства и метаданные"
+
+#: src/library/menu.rs:174 src/library/menu.rs:185 src/library/menu.rs:218
+msgid "Shuffle"
+msgstr "Перемешать"
+
+#: src/library/menu.rs:175
+msgid "Mark All as Watched"
+msgstr "Отметить всё как просмотренное"
+
+#: src/library/menu.rs:176
+msgid "Mark All as Unwatched"
+msgstr "Отметить всё как непросмотренное"
+
+#: src/library/menu.rs:186 src/library/menu.rs:412
+msgid "Export Playlist"
+msgstr "Экспортировать плейлист"
+
+#: src/library/menu.rs:188 src/library/menu.rs:201
+msgid "Add Subtitle Tracks"
+msgstr "Добавить дорожки субтитров"
+
+#: src/library/menu.rs:217
+msgid "Play All"
+msgstr "Воспроизвести всё"
+
+#: src/library/menu.rs:225
+msgid "Add File"
+msgstr "Добавить файл"
+
+#: src/library/menu.rs:226 src/library/menu.rs:229
+msgid "Add Folder"
+msgstr "Добавить папку"
+
+#: src/library/menu.rs:244 src/open.rs:331
+msgid "New Playlist…"
+msgstr "Новый плейлист…"
+
+#: src/library/menu.rs:380
+msgid "Add a Folder to the Playlist"
+msgstr "Добавить папку в плейлист"
+
+#: src/library/menu.rs:384
+msgid "Add Files to the Playlist"
+msgstr "Добавить файлы в плейлист"
+
+#: src/library/menu.rs:385 src/open.rs:155 src/open.rs:276
+msgid "Media files"
+msgstr "Медиафайлы"
+
+#: src/library.rs:138
+msgid "Unwatched First"
+msgstr "Сначала непросмотренные"
+
+#: src/library.rs:139
+msgid "Watched First"
+msgstr "Сначала просмотренные"
+
+#: src/library.rs:140
+msgid "Newest First"
+msgstr "Сначала новые"
+
+#: src/library.rs:141
+msgid "Oldest First"
+msgstr "Сначала старые"
+
+#: src/library.rs:142
+msgid "Title A–Z"
+msgstr "Название А–Я"
+
+#: src/library.rs:143
+msgid "Title Z–A"
+msgstr "Название Я–А"
+
+#: src/library.rs:366
+msgid "there are no links"
+msgstr "ссылки отсутствуют"
+
+#: src/library.rs:589
+msgid "Add a Video Folder"
+msgstr "Добавить папку с видео"
+
+#: src/library.rs:590
+msgid "Add a Music Folder"
+msgstr "Добавить папку с музыкой"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/library.rs:637 src/queue.rs:79
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} элемент"
+msgstr[1] "{n} элемента"
+msgstr[2] "{n} элементов"
+
+#: src/library.rs:800
+msgid "Listen Again"
+msgstr "Прослушать снова"
+
+#: src/library.rs:802
+msgid "Frequently Visited Folders"
+msgstr "Часто используемые папки"
+
+#: src/library.rs:815
+msgid "Latest Streams"
+msgstr "Последние потоки"
+
+#: src/library.rs:817 src/preferences.rs:506
+msgid "Add a video folder"
+msgstr "Добавить папку с видео"
+
+#: src/library.rs:818 src/library.rs:832 src/preferences.rs:512
+msgid "Add a music folder"
+msgstr "Добавить папку с музыкой"
+
+#: src/library.rs:823 src/library.rs:878 src/preferences.rs:508
+#: src/preferences.rs:514
+msgid "Add"
+msgstr "Добавить"
+
+#: src/library.rs:824 src/library.rs:1085 src/library.rs:1112
+msgid "Songs"
+msgstr "Композиции"
+
+#: src/library.rs:825 src/music.rs:30
+msgid "Albums"
+msgstr "Альбомы"
+
+#: src/library.rs:826 src/music.rs:31
+msgid "Artists"
+msgstr "Исполнители"
+
+#: src/library.rs:827 src/music.rs:32
+msgid "Genres"
+msgstr "Жанры"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/library.rs:845
+msgid "Reading tags… {} left"
+msgstr "Чтение тегов… осталось {}"
+
+#: src/library.rs:899
+msgid "Add Network Stream"
+msgstr "Добавить сетевой поток"
+
+#: src/library.rs:953
+msgid "Reading the playlist…"
+msgstr "Чтение плейлиста…"
+
+#: src/library.rs:957
+msgid "Create playlist"
+msgstr "Создать плейлист"
+
+#: src/music.rs:38
+msgid "Unknown Album"
+msgstr "Неизвестный альбом"
+
+#: src/music.rs:39
+msgid "Unknown Artist"
+msgstr "Неизвестный исполнитель"
+
+#: src/music.rs:40
+msgid "Unknown Genre"
+msgstr "Неизвестный жанр"
+
+#: src/open.rs:93
+msgid "Nothing played yet"
+msgstr "Пока ничего не воспроизводилось"
+
+#: src/open.rs:101
+msgid "Show All in Library"
+msgstr "Показать всё в медиатеке"
+
+#: src/open.rs:157 src/open.rs:278
+msgid "All files"
+msgstr "Все файлы"
+
+#: src/open.rs:239
+msgid "Playlist Cover"
+msgstr "Обложка плейлиста"
+
+#: src/open.rs:240
+msgid "Images"
+msgstr "Изображения"
+
+#: src/open.rs:327
+msgid "Show Queue"
+msgstr "Показать очередь"
+
+#: src/open.rs:338
+msgid "Save Queue as Playlist…"
+msgstr "Сохранить очередь как плейлист…"
+
+#: src/opensubtitles.rs:49
+msgid "OpenSubtitles refused the API key or login"
+msgstr "OpenSubtitles отклонил API-ключ или данные для входа"
+
+#: src/opensubtitles.rs:50
+msgid "OpenSubtitles' download limit for today is reached"
+msgstr "Достигнут дневной лимит загрузок OpenSubtitles"
+
+#: src/opensubtitles.rs:51
+msgid "OpenSubtitles asks to slow down; try again shortly"
+msgstr "OpenSubtitles просит снизить частоту запросов; повторите попытку чуть позже"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/opensubtitles.rs:52
+msgid "OpenSubtitles answered {}"
+msgstr "Ответ OpenSubtitles: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/opensubtitles.rs:53
+msgid "couldn't reach OpenSubtitles: {}"
+msgstr "не удалось подключиться к OpenSubtitles: {}"
+
+#: src/opensubtitles.rs:61
+msgid "Add your OpenSubtitles API key in Settings › Subtitles first."
+msgstr "Сначала добавьте API-ключ OpenSubtitles в разделе «Настройки › Субтитры»."
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/opensubtitles.rs:93 src/opensubtitles.rs:118
+msgid "OpenSubtitles sent something unreadable: {}"
+msgstr "OpenSubtitles прислал данные, которые не удалось прочитать: {}"
+
+#: src/opensubtitles.rs:127
+msgid "OpenSubtitles gave no download link"
+msgstr "OpenSubtitles не предоставил ссылку для загрузки"
+
+#: src/opensubtitles.rs:161
+msgid "too small to hash"
+msgstr "слишком маленький файл для вычисления хеша"
+
+#: src/opensubtitles.rs:177
+msgid "English"
+msgstr "Английский"
+
+#: src/opensubtitles.rs:178
+msgid "Spanish"
+msgstr "Испанский"
+
+#: src/opensubtitles.rs:179
+msgid "French"
+msgstr "Французский"
+
+#: src/opensubtitles.rs:180
+msgid "German"
+msgstr "Немецкий"
+
+#: src/opensubtitles.rs:181
+msgid "Italian"
+msgstr "Итальянский"
+
+#: src/opensubtitles.rs:182
+msgid "Portuguese"
+msgstr "Португальский"
+
+#: src/opensubtitles.rs:183
+msgid "Portuguese (Brazil)"
+msgstr "Португальский (Бразилия)"
+
+#: src/opensubtitles.rs:184
+msgid "Dutch"
+msgstr "Нидерландский"
+
+#: src/opensubtitles.rs:185
+msgid "Swedish"
+msgstr "Шведский"
+
+#: src/opensubtitles.rs:186
+msgid "Danish"
+msgstr "Датский"
+
+#: src/opensubtitles.rs:187
+msgid "Norwegian"
+msgstr "Норвежский"
+
+#: src/opensubtitles.rs:188
+msgid "Finnish"
+msgstr "Финский"
+
+#: src/opensubtitles.rs:189
+msgid "Polish"
+msgstr "Польский"
+
+#: src/opensubtitles.rs:190
+msgid "Czech"
+msgstr "Чешский"
+
+#: src/opensubtitles.rs:191
+msgid "Hungarian"
+msgstr "Венгерский"
+
+#: src/opensubtitles.rs:192
+msgid "Romanian"
+msgstr "Румынский"
+
+#: src/opensubtitles.rs:193
+msgid "Greek"
+msgstr "Греческий"
+
+#: src/opensubtitles.rs:194
+msgid "Turkish"
+msgstr "Турецкий"
+
+#: src/opensubtitles.rs:195
+msgid "Russian"
+msgstr "Русский"
+
+#: src/opensubtitles.rs:196
+msgid "Ukrainian"
+msgstr "Украинский"
+
+#: src/opensubtitles.rs:197
+msgid "Arabic"
+msgstr "Арабский"
+
+#: src/opensubtitles.rs:198
+msgid "Hebrew"
+msgstr "Иврит"
+
+#: src/opensubtitles.rs:199
+msgid "Hindi"
+msgstr "Хинди"
+
+#: src/opensubtitles.rs:200
+msgid "Japanese"
+msgstr "Японский"
+
+#: src/opensubtitles.rs:201
+msgid "Korean"
+msgstr "Корейский"
+
+#: src/opensubtitles.rs:202
+msgid "Chinese (Simplified)"
+msgstr "Китайский (упрощённый)"
+
+#: src/opensubtitles.rs:203
+msgid "Chinese (Traditional)"
+msgstr "Китайский (традиционный)"
+
+#: src/opensubtitles.rs:204
+msgid "Vietnamese"
+msgstr "Вьетнамский"
+
+#: src/opensubtitles.rs:205
+msgid "Thai"
+msgstr "Тайский"
+
+#: src/opensubtitles.rs:206
+msgid "Indonesian"
+msgstr "Индонезийский"
+
+#: src/playlists.rs:97
+msgid "the name is empty"
+msgstr "название не указано"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/playlists.rs:105
+msgid "the cover: {}"
+msgstr "обложка: {}"
+
+#: src/preferences.rs:38
+msgid "Global Settings"
+msgstr "Общие настройки"
+
+#: src/preferences.rs:39
+msgid "Interface Settings"
+msgstr "Настройки интерфейса"
+
+#: src/preferences.rs:40
+msgid "Privacy Settings"
+msgstr "Настройки конфиденциальности"
+
+#: src/preferences.rs:42
+msgid "Playback Preferences"
+msgstr "Настройки воспроизведения"
+
+#: src/preferences.rs:43
+msgid "Video Defaults"
+msgstr "Параметры видео по умолчанию"
+
+#: src/preferences.rs:44
+msgid "Audio Defaults"
+msgstr "Параметры аудио по умолчанию"
+
+#: src/preferences.rs:45
+msgid "Subtitle Defaults"
+msgstr "Параметры субтитров по умолчанию"
+
+#: src/preferences.rs:57
+msgid "Takes effect the next time Ferricone starts."
+msgstr "Вступит в силу при следующем запуске Ferricone."
+
+#: src/preferences.rs:158
+msgid ""
+"Take the colors and light or dark mode of your Omarchy theme, and follow it "
+"when the theme changes."
+msgstr "Использовать цвета и светлый или тёмный режим темы Omarchy и автоматически применять их при смене темы."
+
+#: src/preferences.rs:165
+msgid "Theme"
+msgstr "Тема"
+
+#: src/preferences.rs:166
+msgid "Dark, Light, or System to follow the desktop's light or dark setting."
+msgstr "Тёмная, светлая или системная — в соответствии с настройками оформления рабочего стола."
+
+#: src/preferences.rs:185
+msgid "Language"
+msgstr "Язык"
+
+#: src/preferences.rs:186
+msgid ""
+"The language of the interface. System follows the desktop's, in English when "
+"Ferricone doesn't have it."
+msgstr "Язык интерфейса. Системный вариант соответствует настройкам рабочего стола; если Ferricone не поддерживает этот язык, используется английский."
+
+#: src/preferences.rs:193
+msgid "Accent color"
+msgstr "Акцентный цвет"
+
+#: src/preferences.rs:194
+msgid ""
+"The color of the play button, selections and progress. The last swatch picks "
+"any color."
+msgstr "Цвет кнопки воспроизведения, выделения и индикатора прогресса. Последний образец позволяет выбрать любой цвет."
+
+#: src/preferences.rs:202
+msgid "Check for updates automatically"
+msgstr "Автоматически проверять обновления"
+
+#: src/preferences.rs:203
+msgid ""
+"Once a day, Ferricone asks GitHub for its newest release. Nothing about you "
+"or what you play is sent."
+msgstr "Раз в день Ferricone проверяет на GitHub наличие новой версии. Данные о вас и воспроизводимом контенте не отправляются."
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/preferences.rs:211
+msgid "What's new in {}"
+msgstr "Что нового в версии {}"
+
+#: src/preferences.rs:212
+msgid "The release notes on GitHub."
+msgstr "Примечания к выпуску на GitHub."
+
+#: src/preferences.rs:218
+msgid "Updates"
+msgstr "Обновления"
+
+#: src/preferences.rs:220
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+#: src/preferences.rs:224
+msgid "Save a log"
+msgstr "Сохранять журнал"
+
+#: src/preferences.rs:225
+msgid "Write the player engine's messages to the log file below."
+msgstr "Записывать сообщения движка плеера в указанный ниже файл журнала."
+
+#: src/preferences.rs:228
+msgid "Log file"
+msgstr "Файл журнала"
+
+#: src/preferences.rs:228
+msgid "Where the log is written."
+msgstr "Путь для сохранения журнала."
+
+#: src/preferences.rs:231
+msgid "Log details"
+msgstr "Подробность журнала"
+
+#: src/preferences.rs:232
+msgid "How much the engine reports, in the log and in a terminal."
+msgstr "Определяет, сколько сообщений движок выводит в журнал и терминал."
+
+#: src/preferences.rs:233
+msgid "Nothing"
+msgstr "Ничего"
+
+#: src/preferences.rs:233
+msgid "Errors only"
+msgstr "Только ошибки"
+
+#: src/preferences.rs:233
+msgid "Errors and warnings"
+msgstr "Ошибки и предупреждения"
+
+#: src/preferences.rs:233
+msgid "Everything"
+msgstr "Все сообщения"
+
+#: src/preferences.rs:248
+msgid "Additional player engine options"
+msgstr "Дополнительные параметры движка плеера"
+
+#: src/preferences.rs:249
+msgid "libVLC command-line options, separated by spaces."
+msgstr "Параметры командной строки libVLC, разделённые пробелами."
+
+#: src/preferences.rs:254
+msgid "Open the settings folder"
+msgstr "Открыть папку настроек"
+
+#: src/preferences.rs:255
+msgid "Where app.toml, presets.toml and library.toml are kept."
+msgstr "Папка с файлами app.toml, presets.toml и library.toml."
+
+#: src/preferences.rs:260
+msgid "Reset all settings"
+msgstr "Сбросить все настройки"
+
+#: src/preferences.rs:261
+msgid ""
+"Puts every setting on these pages back as it was at first. The library, "
+"playlists, history and folder presets stay."
+msgstr "Возвращает все настройки на этих страницах к исходным значениям. Медиатека, плейлисты, история и профили папок сохраняются."
+
+#: src/preferences.rs:262
+msgid "Really reset?"
+msgstr "Действительно сбросить?"
+
+#: src/preferences.rs:262
+msgid "Reset"
+msgstr "Сбросить"
+
+#: src/preferences.rs:270
+msgid "Window"
+msgstr "Окно"
+
+#: src/preferences.rs:273
+msgid "Show the file name in the title bar"
+msgstr "Показывать имя файла в заголовке окна"
+
+#: src/preferences.rs:274
+msgid "Otherwise the title bar always reads Ferricone Player."
+msgstr "В противном случае в заголовке окна всегда отображается Ferricone Player."
+
+#: src/preferences.rs:279
+msgid "Playback Controls"
+msgstr "Элементы управления воспроизведением"
+
+#: src/preferences.rs:283
+msgid "Auto-hide the controls"
+msgstr "Автоматически скрывать элементы управления"
+
+#: src/preferences.rs:284
+msgid "When the title and control bars slide away over the video."
+msgstr "Скрывать панели заголовка и управления поверх видео."
+
+#: src/preferences.rs:285
+msgid "In fullscreen only"
+msgstr "Только в полноэкранном режиме"
+
+#: src/preferences.rs:285 src/preferences.rs:376
+msgid "Never"
+msgstr "Никогда"
+
+#: src/preferences.rs:295 src/preferences.rs:533
+msgid "5 s"
+msgstr "5 s"
+
+#: src/preferences.rs:295 src/preferences.rs:533
+msgid "10 s"
+msgstr "10 s"
+
+#: src/preferences.rs:299
+msgid "Hide after"
+msgstr "Скрывать через"
+
+#: src/preferences.rs:300
+msgid ""
+"How long the pointer can rest before the bars and the pointer hide; moving "
+"it shows them again."
+msgstr "Время бездействия указателя, после которого панели и сам указатель скрываются. При движении указателя они появляются снова."
+
+#: src/preferences.rs:308
+msgid "Introduction"
+msgstr "Введение"
+
+#: src/preferences.rs:311
+msgid "Show the introduction again"
+msgstr "Показать введение снова"
+
+#: src/preferences.rs:312
+msgid "The welcome, theme and shortcut pages from the first start."
+msgstr "Экраны приветствия, выбора темы и сочетаний клавиш, отображаемые при первом запуске."
+
+#: src/preferences.rs:313
+msgid "Show"
+msgstr "Показать"
+
+#: src/preferences.rs:319
+msgid "History"
+msgstr "История"
+
+#: src/preferences.rs:323
+msgid "Save recently played items"
+msgstr "Сохранять недавно воспроизведённые элементы"
+
+#: src/preferences.rs:324
+msgid ""
+"Keeps what you play for the library's Recent, Home and watched progress."
+msgstr "Сохраняет историю воспроизведения для разделов «Недавние», «Главная» и учёта просмотренного в медиатеке."
+
+#: src/preferences.rs:329
+msgid "Remember the playback position"
+msgstr "Запоминать позицию воспроизведения"
+
+#: src/preferences.rs:330
+msgid "Offers to continue an item where you left it."
+msgstr "Предлагает продолжить воспроизведение с места остановки."
+
+#: src/preferences.rs:335
+msgid "Never remember items matching"
+msgstr "Не запоминать элементы, соответствующие"
+
+#: src/preferences.rs:336
+msgid ""
+"Words, separated by commas: items whose file path or address contains one "
+"are left out of the history and positions."
+msgstr "Слова через запятую. Элементы, путь или адрес которых содержит любое из этих слов, не попадают в историю, а позиция воспроизведения не сохраняется."
+
+#: src/preferences.rs:341
+msgid "Clear history now"
+msgstr "Очистить историю"
+
+#: src/preferences.rs:342
+msgid "Forgets every played item and position. Playlists and the library stay."
+msgstr "Удаляет историю воспроизведения и все сохранённые позиции. Плейлисты и медиатека остаются."
+
+#: src/preferences.rs:343 src/preferences.rs:524
+msgid "Clear"
+msgstr "Очистить"
+
+#: src/preferences.rs:351
+msgid "Fetch titles and cover art from the internet"
+msgstr "Получать названия и обложки из интернета"
+
+#: src/preferences.rs:352
+msgid "Lets the player engine look up missing titles and covers online."
+msgstr "Позволяет движку плеера искать отсутствующие названия и обложки в интернете."
+
+#: src/preferences.rs:358
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: src/preferences.rs:362
+msgid "Keyboard shortcuts"
+msgstr "Сочетания клавиш"
+
+#: src/preferences.rs:363
+msgid "See and change the keys the player acts on."
+msgstr "Просмотр и изменение клавиш управления плеером."
+
+#: src/preferences.rs:364
+msgid "Change"
+msgstr "Изменить"
+
+#: src/preferences.rs:370
+msgid "Startup"
+msgstr "Запуск"
+
+#: src/preferences.rs:374
+msgid "Continue where you left off"
+msgstr "Продолжать с места остановки"
+
+#: src/preferences.rs:375
+msgid ""
+"Ask offers it in a pill while the item starts from the top; Always jumps "
+"there."
+msgstr "При выборе «Спрашивать» появляется предложение продолжить, а воспроизведение начинается с начала. «Всегда» сразу возвращает к сохранённой позиции."
+
+#: src/preferences.rs:376
+msgid "Ask"
+msgstr "Спрашивать"
+
+#: src/preferences.rs:376
+msgid "Always"
+msgstr "Всегда"
+
+#: src/preferences.rs:385
+msgid "Start playing as soon as a file opens"
+msgstr "Начинать воспроизведение сразу после открытия файла"
+
+#: src/preferences.rs:386
+msgid "Otherwise items open paused."
+msgstr "В противном случае элементы открываются на паузе."
+
+#: src/preferences.rs:392
+msgid "Order"
+msgstr "Порядок"
+
+#: src/preferences.rs:396
+msgid "Stop after each item"
+msgstr "Останавливать после каждого элемента"
+
+#: src/preferences.rs:397
+msgid "Don't go on to the next item in the queue."
+msgstr "Не переходить к следующему элементу очереди."
+
+#: src/preferences.rs:402
+msgid "When the queue ends"
+msgstr "Когда очередь закончится"
+
+#: src/preferences.rs:403
+msgid ""
+"After the last item: offer or play the next file in its folder, stop, or "
+"quit."
+msgstr "После последнего элемента предложить или начать воспроизведение следующего файла в папке, остановить воспроизведение или выйти."
+
+#: src/preferences.rs:404
+msgid "Offer the next in the folder"
+msgstr "Предложить следующий файл в папке"
+
+#: src/preferences.rs:404
+msgid "Play the next in the folder"
+msgstr "Воспроизвести следующий файл в папке"
+
+#: src/preferences.rs:415
+msgid "Seeking"
+msgstr "Перемотка"
+
+#: src/preferences.rs:419
+msgid "Seek precisely"
+msgstr "Точная перемотка"
+
+#: src/preferences.rs:420
+msgid ""
+"Land on the exact moment clicked; off jumps to the nearest keyframe, which "
+"is quicker on large files."
+msgstr "Переходить точно к выбранному моменту. Если выключено, переход выполняется к ближайшему ключевому кадру — это быстрее для больших файлов."
+
+#: src/preferences.rs:425
+msgid "Show a thumbnail while scrubbing"
+msgstr "Показывать миниатюру при перемотке"
+
+#: src/preferences.rs:426
+msgid "The frame under the pointer above the seek bar."
+msgstr "Кадр под указателем отображается над полосой перемотки."
+
+#: src/preferences.rs:432 src/preferences.rs:492
+msgid "Per Folder"
+msgstr "Для каждой папки"
+
+#: src/preferences.rs:435
+msgid ""
+"Speed, preferred tracks and the sleep timer are in the player's settings "
+"sidebar (the gear on the control bar), where they can be kept for a folder."
+msgstr "Скорость, предпочитаемые дорожки и таймер сна находятся на боковой панели настроек плеера (значок шестерёнки на панели управления). Эти параметры можно сохранять отдельно для каждой папки."
+
+#: src/preferences.rs:444
+msgid ""
+"Flip, rotation, zoom, aspect ratio, crop and the video filters are in the "
+"player's settings sidebar (the gear on the control bar), where they can be "
+"kept for a folder."
+msgstr "Отражение, поворот, масштаб, соотношение сторон, обрезка и видеофильтры находятся на боковой панели настроек плеера (значок шестерёнки на панели управления). Эти параметры можно сохранять отдельно для каждой папки."
+
+#: src/preferences.rs:452
+msgid ""
+"The equalizer, compressor, spatial audio, stereo widening, pitch and delay "
+"are in the player's settings sidebar (the gear on the control bar), where "
+"they can be kept for a folder."
+msgstr "Эквалайзер, компрессор, пространственный звук, расширение стереобазы, высота тона и задержка находятся на боковой панели настроек плеера (значок шестерёнки на панели управления). Эти параметры можно сохранять отдельно для каждой папки."
+
+#: src/preferences.rs:458
+msgid "OpenSubtitles"
+msgstr "OpenSubtitles"
+
+#: src/preferences.rs:464
+msgid "API key"
+msgstr "API-ключ"
+
+#: src/preferences.rs:465
+msgid ""
+"Add Subtitles searches opensubtitles.com with it. Get a free key from your "
+"account there (API consumers); it is kept in app.toml, readable only by you."
+msgstr "С его помощью функция добавления субтитров выполняет поиск на opensubtitles.com. Бесплатный ключ можно получить в своём аккаунте в разделе API consumers. Он хранится в app.toml и доступен только вам."
+
+#: src/preferences.rs:471
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: src/preferences.rs:472
+msgid "Optional: logging in raises how many subtitles you can download a day."
+msgstr "Необязательно: вход в аккаунт увеличивает дневной лимит загрузки субтитров."
+
+#: src/preferences.rs:477
+msgid "Password"
+msgstr "Пароль"
+
+#: src/preferences.rs:477
+msgid ""
+"Your opensubtitles.com password, kept in app.toml, readable only by you."
+msgstr "Ваш пароль opensubtitles.com. Он хранится в app.toml и доступен только вам."
+
+#: src/preferences.rs:481
+msgid "Search language"
+msgstr "Язык поиска"
+
+#: src/preferences.rs:482
+msgid "The language Add Subtitles looks for first."
+msgstr "Язык, на котором функция добавления субтитров выполняет поиск в первую очередь."
+
+#: src/preferences.rs:495
+msgid ""
+"Preferred subtitles, delay, font, colors, size and outline are in the "
+"player's settings sidebar (the gear on the control bar), where they can be "
+"kept for a folder."
+msgstr "Предпочитаемые субтитры, задержка, шрифт, цвета, размер и обводка настраиваются на боковой панели настроек плеера (значок шестерёнки на панели управления). Эти параметры можно сохранять отдельно для каждой папки."
+
+#: src/preferences.rs:502
+msgid "Folders"
+msgstr "Папки"
+
+#: src/preferences.rs:507
+msgid "Its videos appear under Videos in the library."
+msgstr "Видео из этой папки отображаются в разделе «Видео» медиатеки."
+
+#: src/preferences.rs:513
+msgid "Its music appears under Music, read for albums, artists and genres."
+msgstr "Музыка из этой папки отображается в разделе «Музыка» и сортируется по альбомам, исполнителям и жанрам."
+
+#: src/preferences.rs:519
+msgid "Thumbnails"
+msgstr "Миниатюры"
+
+#: src/preferences.rs:522
+msgid "Clear the thumbnail cache"
+msgstr "Очистить кэш миниатюр"
+
+#: src/preferences.rs:523
+msgid "Thumbnails are made again as the library shows them."
+msgstr "Миниатюры будут созданы заново при отображении элементов медиатеки."
+
+#: src/preferences.rs:529
+msgid "Streaming"
+msgstr "Потоковое воспроизведение"
+
+#: src/preferences.rs:533
+msgid "0.3 s"
+msgstr "0.3 s"
+
+#: src/preferences.rs:537
+msgid "Network buffer"
+msgstr "Сетевой буфер"
+
+#: src/preferences.rs:538
+msgid ""
+"How much of a stream is loaded ahead. More rides out a slow connection; less "
+"starts sooner."
+msgstr "Объём данных потока, загружаемых заранее. Большой буфер помогает при медленном соединении, а маленький позволяет быстрее начать воспроизведение."
+
+#: src/preferences.rs:543
+msgid "Decoding"
+msgstr "Декодирование"
+
+#: src/preferences.rs:546
+msgid "Hardware-accelerated decoding"
+msgstr "Аппаратное ускорение декодирования"
+
+#: src/preferences.rs:547
+msgid ""
+"Decode video on the graphics card where it can. Turn off if video shows "
+"glitches."
+msgstr "По возможности декодировать видео с помощью видеокарты. Отключите эту функцию, если при воспроизведении появляются артефакты."
+
+#: src/preferences.rs:556
+msgid "Recordings folder"
+msgstr "Папка для записей"
+
+#: src/preferences.rs:557
+msgid "Where R and the menu's Record save to. Empty uses your Videos folder."
+msgstr "Папка, в которую сохраняются записи при нажатии R или выборе команды «Запись» в меню. Если поле пустое, используется папка «Видео»."
+
+#: src/preferences.rs:562
+msgid "Choose the recordings folder"
+msgstr "Выбрать папку для записей"
+
+#: src/preferences.rs:563
+msgid "Pick the folder with the file chooser instead of typing it."
+msgstr "Выберите папку в диалоговом окне вместо ввода пути вручную."
+
+#: src/preferences.rs:570
+msgid "Add-ons and skins arrive in a later update."
+msgstr "Дополнения и темы оформления появятся в одном из следующих обновлений."
+
+#: src/preferences.rs:621
+msgid "Search Results"
+msgstr "Результаты поиска"
+
+#: src/preferences.rs:836
+msgid "Choose the Recordings Folder"
+msgstr "Выберите папку для записей"
+
+#: src/presets.rs:46
+msgid "As Recorded"
+msgstr "Как в оригинале"
+
+#: src/presets.rs:47
+msgid "Stereo"
+msgstr "Стерео"
+
+#: src/presets.rs:48
+msgid "Reverse Stereo"
+msgstr "Обратное стерео"
+
+#: src/presets.rs:49
+msgid "Left Channel"
+msgstr "Левый канал"
+
+#: src/presets.rs:50
+msgid "Right Channel"
+msgstr "Правый канал"
+
+#: src/presets.rs:51
+msgid "Dolby Surround"
+msgstr "Dolby Surround"
+
+#: src/presets.rs:52
+msgid "Mono"
+msgstr "Моно"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/queue.rs:299
+msgid "Chapter {}"
+msgstr "Глава {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/queue.rs:330
+msgid "{}h {}m"
+msgstr "{} ч {} мин"
+
+#: src/settings.rs:20
+msgid "Off"
+msgstr "Выкл."
+
+#: src/settings.rs:21
+msgid "15 Minutes"
+msgstr "15 минут"
+
+#: src/settings.rs:22
+msgid "30 Minutes"
+msgstr "30 минут"
+
+#: src/settings.rs:23
+msgid "45 Minutes"
+msgstr "45 минут"
+
+#: src/settings.rs:24
+msgid "1 Hour"
+msgstr "1 час"
+
+#: src/settings.rs:25
+msgid "2 Hours"
+msgstr "2 часа"
+
+#: src/settings.rs:26
+msgid "End of This Item"
+msgstr "В конце этого элемента"
+
+#: src/settings.rs:91
+msgid "Auto"
+msgstr "Авто"
+
+#: src/settings.rs:99
+msgid "Any"
+msgstr "Любой"
+
+#: src/settings.rs:118
+msgid "Thin"
+msgstr "Тонкий"
+
+#: src/settings.rs:118 src/settings.rs:173
+msgid "Normal"
+msgstr "Обычный"
+
+#: src/settings.rs:118
+msgid "Thick"
+msgstr "Толстый"
+
+#: src/settings.rs:184
+msgid "Default Preset"
+msgstr "Профиль по умолчанию"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:190
+msgid "This Folder: {}"
+msgstr "Эта папка: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:375 src/settings.rs:807
+msgid "Speed {}x"
+msgstr "Скорость: {}×"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:405
+msgid "Audio delay {}"
+msgstr "Задержка аудио: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:435 src/subtimeline.rs:212
+msgid "Subtitle delay {}"
+msgstr "Задержка субтитров: {}"
+
+#: src/settings.rs:669
+msgid "Applies to the next item opened"
+msgstr "Применяется к следующему открытому элементу"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:737
+msgid "Settings now stick to “{}”"
+msgstr "Теперь настройки сохраняются для «{}»"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:740
+msgid "“{}” uses the default preset"
+msgstr "Для «{}» используется профиль по умолчанию"
+
+#: src/settings.rs:765
+msgid "Sleep timer: paused"
+msgstr "Таймер сна: пауза"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:799
+msgid "Video {} × {}"
+msgstr "Видео {} × {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:802
+msgid "Frames decoded {}"
+msgstr "Декодировано кадров: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:803
+msgid "Frames shown {}"
+msgstr "Показано кадров: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/settings.rs:804
+msgid "Late {} · lost {}"
+msgstr "Опоздало {} · потеряно {}"
+
+#: src/shortcuts.rs:27
+msgid "Play / pause"
+msgstr "Воспроизведение / пауза"
+
+#: src/shortcuts.rs:29
+msgid "Previous item"
+msgstr "Предыдущий элемент"
+
+#: src/shortcuts.rs:30
+msgid "Next item"
+msgstr "Следующий элемент"
+
+#: src/shortcuts.rs:31
+msgid "Back 10 seconds"
+msgstr "Назад на 10 секунд"
+
+#: src/shortcuts.rs:32
+msgid "Forward 10 seconds"
+msgstr "Вперёд на 10 секунд"
+
+#: src/shortcuts.rs:33
+msgid "Slower"
+msgstr "Медленнее"
+
+#: src/shortcuts.rs:34
+msgid "Faster"
+msgstr "Быстрее"
+
+#: src/shortcuts.rs:36 src/shortcuts.rs:37 src/shortcuts.rs:38
+#: src/shortcuts.rs:39 src/shortcuts.rs:40 src/shortcuts.rs:41
+msgid "View and Sound"
+msgstr "Изображение и звук"
+
+#: src/shortcuts.rs:36
+msgid "Toggle fullscreen"
+msgstr "Переключить полноэкранный режим"
+
+#: src/shortcuts.rs:37
+msgid "Volume up"
+msgstr "Увеличить громкость"
+
+#: src/shortcuts.rs:38
+msgid "Volume down"
+msgstr "Уменьшить громкость"
+
+#: src/shortcuts.rs:40
+msgid "Audio tracks"
+msgstr "Аудиодорожки"
+
+#: src/shortcuts.rs:41
+msgid "Subtitle tracks"
+msgstr "Дорожки субтитров"
+
+#: src/shortcuts.rs:42 src/shortcuts.rs:43 src/shortcuts.rs:44
+#: src/shortcuts.rs:45
+msgid "Sync"
+msgstr "Синхронизация"
+
+#: src/shortcuts.rs:42
+msgid "Audio earlier"
+msgstr "Сдвинуть аудио раньше"
+
+#: src/shortcuts.rs:43
+msgid "Audio later"
+msgstr "Сдвинуть аудио позже"
+
+#: src/shortcuts.rs:44
+msgid "Subtitles earlier"
+msgstr "Сдвинуть субтитры раньше"
+
+#: src/shortcuts.rs:45
+msgid "Subtitles later"
+msgstr "Сдвинуть субтитры позже"
+
+#: src/shortcuts.rs:50
+msgid "Close a panel, a menu or fullscreen"
+msgstr "Закрыть панель, меню или полноэкранный режим"
+
+#: src/shortcuts.rs:51
+msgid "Continue where you left off, or play the next item"
+msgstr "Продолжить с места остановки или воспроизвести следующий элемент"
+
+#: src/shortcuts.rs:52
+msgid "Hide the interface"
+msgstr "Скрыть интерфейс"
+
+#: src/shortcuts.rs:53
+msgid "Open files"
+msgstr "Открыть файлы"
+
+#: src/shortcuts.rs:54
+msgid "Open a folder"
+msgstr "Открыть папку"
+
+#: src/shortcuts.rs:55
+msgid "Open a network stream"
+msgstr "Открыть сетевой поток"
+
+#: src/shortcuts.rs:56
+msgid "Add a bookmark"
+msgstr "Добавить закладку"
+
+#: src/shortcuts.rs:73
+msgid "Tab"
+msgstr "Tab"
+
+#: src/shortcuts.rs:74
+msgid "Backspace"
+msgstr "Backspace"
+
+#: src/shortcuts.rs:75
+msgid "Delete"
+msgstr "Delete"
+
+#: src/shortcuts.rs:81
+msgid "Insert"
+msgstr "Insert"
+
+#: src/shortcuts.rs:83
+msgid "End"
+msgstr "End"
+
+#: src/shortcuts.rs:84
+msgid "Page Up"
+msgstr "Page Up"
+
+#: src/shortcuts.rs:85
+msgid "Page Down"
+msgstr "Page Down"
+
+#: src/shortcuts.rs:156
+msgid "Fixed"
+msgstr "Фиксированный"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/state.rs:158
+msgid "Bookmark {}"
+msgstr "Закладка {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:86
+msgid "Update to {}"
+msgstr "Обновить до версии {}"
+
+#: src/update.rs:87
+msgid "Restart to update"
+msgstr "Перезапустите приложение для обновления"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:198 src/update.rs:201
+msgid "couldn't reach GitHub: {}"
+msgstr "не удалось подключиться к GitHub: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:203
+msgid "GitHub's answer was unreadable: {}"
+msgstr "не удалось прочитать ответ GitHub: {}"
+
+#: src/update.rs:394
+msgid "no package for this copy"
+msgstr "для этой сборки нет пакета"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:400
+msgid "the release has no {} file"
+msgstr "в выпуске отсутствует файл {}"
+
+#: src/update.rs:402
+msgid "the release has no SHA256SUMS"
+msgstr "в выпуске отсутствует SHA256SUMS"
+
+#: src/update.rs:403
+msgid "the release isn't signed"
+msgstr "выпуск не подписан"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:409
+msgid "SHA256SUMS doesn't list {}"
+msgstr "файл SHA256SUMS не содержит запись для {}"
+
+#: src/update.rs:413
+msgid "the AppImage has no folder"
+msgstr "в AppImage отсутствует папка"
+
+#: src/update.rs:414
+msgid "no cache folder"
+msgstr "папка кэша отсутствует"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:444 src/update.rs:449 src/update.rs:457 src/update.rs:468
+msgid "download failed: {}"
+msgstr "ошибка загрузки: {}"
+
+#: src/update.rs:485
+msgid "the download doesn't match its checksum"
+msgstr "контрольная сумма загруженного файла не совпадает"
+
+#: src/update.rs:501 src/update.rs:505
+msgid "the built-in release key is unreadable"
+msgstr "не удалось прочитать встроенный ключ подписи выпусков"
+
+#: src/update.rs:506
+msgid "the built-in release key isn't an Ed25519 key"
+msgstr "встроенный ключ подписи выпусков не является ключом Ed25519"
+
+#: src/update.rs:513
+msgid "the release's signature doesn't match Ferricone's release key"
+msgstr "подпись выпуска не соответствует ключу подписи Ferricone"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:544
+msgid "replacing {}: {}"
+msgstr "замена {}: {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:552
+msgid "unpacking: {}"
+msgstr "распаковка: {}"
+
+#: src/update.rs:558
+msgid "the tarball has no install.sh"
+msgstr "в архиве отсутствует install.sh"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:566
+msgid "pkexec isn't installed. Install the update with: sudo {}"
+msgstr "pkexec не установлен. Установите обновление командой: sudo {}"
+
+#: src/update.rs:573
+msgid "the password prompt was cancelled"
+msgstr "ввод пароля был отменён"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:574
+msgid "no permission to install. Install the update with: sudo {}"
+msgstr "недостаточно прав для установки. Установите обновление командой: sudo {}"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:575
+msgid "{}. Install the update with: sudo {}"
+msgstr "{}. Установите обновление командой: sudo {}"
+
+#: src/update.rs:578
+msgid "this copy wasn't installed from a release"
+msgstr "эта копия была установлена не из официального выпуска"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:583
+msgid "{} isn't installed"
+msgstr "{} не установлен"
+
+#: src/update.rs:605
+msgid "not a package"
+msgstr "не является пакетом"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:660
+msgid "couldn't start {}: {}"
+msgstr "не удалось запустить {}: {}"
+
+#: src/update.rs:670
+msgid "Update"
+msgstr "Обновить"
+
+#: src/update.rs:672 src/update.rs:676 src/update.rs:691
+msgid "Check now"
+msgstr "Проверить сейчас"
+
+#: src/update.rs:673
+msgid "Checking for updates…"
+msgstr "Проверка обновлений…"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:675
+msgid "Ferricone {} is up to date. Checked {}."
+msgstr "Используется актуальная версия Ferricone {}. Проверено: {}."
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:678
+msgid "Ferricone {} is available. You have {}."
+msgstr "Доступна версия Ferricone {}. Установлена версия {}."
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:679
+msgid "Downloading Ferricone {}… {} %"
+msgstr "Загрузка Ferricone {}… {} %"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:683
+msgid "Installing Ferricone {}: confirm with your password…"
+msgstr "Установка Ferricone {}: подтвердите действие паролем…"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:685
+msgid "Installing Ferricone {}…"
+msgstr "Установка Ferricone {}…"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:689
+msgid "Ferricone {} is installed. Restart to use it."
+msgstr "Ferricone {} установлена. Перезапустите приложение, чтобы начать её использовать."
+
+#: src/update.rs:689
+msgid "Restart"
+msgstr "Перезапустить"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:690
+msgid "Couldn't update: {}."
+msgstr "Не удалось обновить приложение: {}."
+
+#: src/update.rs:690
+msgid "Try again"
+msgstr "Повторить попытку"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:691
+msgid "Couldn't check for updates: {}."
+msgstr "Не удалось проверить наличие обновлений: {}."
+
+#: src/update.rs:697
+msgid "just now"
+msgstr "только что"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:698
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] "{n} минуту назад"
+msgstr[1] "{n} минуты назад"
+msgstr[2] "{n} минут назад"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:699
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] "{n} час назад"
+msgstr[1] "{n} часа назад"
+msgstr[2] "{n} часов назад"
+
+#. Keep each {} or {n}: it stands for a value.
+#: src/update.rs:700
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} день назад"
+msgstr[1] "{n} дня назад"
+msgstr[2] "{n} дней назад"
