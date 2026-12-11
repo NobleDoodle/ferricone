@@ -178,9 +178,11 @@ export component ColorPicker inherits Rectangle {
         spacing: 12px;
 
         HorizontalLayout {
+            spacing: 8px;
             PillButton { text: @tr("Cancel"); clicked => { root.cancel(); } }
             Text {
                 horizontal-stretch: 1;
+                wrap: word-wrap;
                 text: @tr("Select Color");
                 font-size: 15px;
                 font-weight: 600;

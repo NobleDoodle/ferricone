@@ -10,7 +10,7 @@ msgstr ""
 msgid "About Ferricone"
 msgstr ""
 
-#: ui/about.slint:80 ui/app.slint:483 ui/app.slint:1180
+#: ui/about.slint:80 ui/app.slint:483 ui/app.slint:1185
 msgid "Ferricone Player"
 msgstr ""
 
@@ -52,7 +52,7 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: ui/addsubs.slint:82 ui/settings.slint:943 src/library/menu.rs:180
+#: ui/addsubs.slint:82 ui/settings.slint:955 src/library/menu.rs:180
 msgid "Add Subtitles"
 msgstr ""
 
@@ -76,15 +76,15 @@ msgstr ""
 msgid "Look Elsewhere"
 msgstr ""
 
-#: ui/addsubs.slint:134 ui/onboarding.slint:367 src/preferences.rs:564
+#: ui/addsubs.slint:134 ui/onboarding.slint:370 src/preferences.rs:564
 msgid "Browse"
 msgstr ""
 
-#: ui/addsubs.slint:165 ui/library.slint:303 ui/library.slint:711 ui/preferences.slint:326
+#: ui/addsubs.slint:165 ui/library.slint:303 ui/library.slint:711 ui/preferences.slint:329
 msgid "Search"
 msgstr ""
 
-#: ui/addsubs.slint:282 ui/dialogs.slint:188 ui/dialogs.slint:411 ui/pickers.slint:181 ui/shortcuts.slint:232
+#: ui/addsubs.slint:282 ui/dialogs.slint:188 ui/dialogs.slint:411 ui/pickers.slint:182 ui/shortcuts.slint:232
 msgid "Cancel"
 msgstr ""
 
@@ -112,7 +112,7 @@ msgstr ""
 msgid "Space"
 msgstr ""
 
-#: ui/app.slint:520 ui/onboarding.slint:461 src/preferences.rs:404 src/shortcuts.rs:28
+#: ui/app.slint:520 ui/onboarding.slint:464 src/preferences.rs:404 src/shortcuts.rs:28
 msgid "Stop"
 msgstr ""
 
@@ -128,7 +128,7 @@ msgstr ""
 msgid "Stop Recording"
 msgstr ""
 
-#: ui/app.slint:523 ui/onboarding.slint:466 ui/onboarding.slint:475 src/shortcuts.rs:35
+#: ui/app.slint:523 ui/onboarding.slint:469 ui/onboarding.slint:478 src/shortcuts.rs:35
 msgid "Record"
 msgstr ""
 
@@ -144,15 +144,15 @@ msgstr ""
 msgid "Ctrl + \\"
 msgstr ""
 
-#: ui/app.slint:525 ui/preferences.slint:370 ui/settings.slint:661 src/preferences.rs:24 src/shortcuts.rs:27 src/shortcuts.rs:28 src/shortcuts.rs:29 src/shortcuts.rs:30 src/shortcuts.rs:31 src/shortcuts.rs:32 src/shortcuts.rs:33 src/shortcuts.rs:34 src/shortcuts.rs:35
+#: ui/app.slint:525 ui/preferences.slint:373 ui/settings.slint:673 src/preferences.rs:24 src/shortcuts.rs:27 src/shortcuts.rs:28 src/shortcuts.rs:29 src/shortcuts.rs:30 src/shortcuts.rs:31 src/shortcuts.rs:32 src/shortcuts.rs:33 src/shortcuts.rs:34 src/shortcuts.rs:35
 msgid "Playback"
 msgstr ""
 
-#: ui/app.slint:526 ui/panels.slint:148 ui/preferences.slint:371 ui/settings.slint:662 src/preferences.rs:25
+#: ui/app.slint:526 ui/panels.slint:148 ui/preferences.slint:374 ui/settings.slint:674 src/preferences.rs:25
 msgid "Video"
 msgstr ""
 
-#: ui/app.slint:527 ui/panels.slint:149 ui/preferences.slint:372 ui/settings.slint:663 src/preferences.rs:26
+#: ui/app.slint:527 ui/panels.slint:149 ui/preferences.slint:375 ui/settings.slint:675 src/preferences.rs:26
 msgid "Audio"
 msgstr ""
 
@@ -240,7 +240,7 @@ msgstr ""
 msgid "Keyboard Shortcuts"
 msgstr ""
 
-#: ui/app.slint:554 ui/settings.slint:992 src/preferences.rs:217
+#: ui/app.slint:554 ui/settings.slint:1004 src/preferences.rs:217
 msgid "Appearance"
 msgstr ""
 
@@ -350,7 +350,7 @@ msgstr ""
 msgid "Recording stopped"
 msgstr ""
 
-#: ui/app.slint:898 ui/preferences.slint:378 src/preferences.rs:31 src/preferences.rs:49 src/preferences.rs:552
+#: ui/app.slint:898 ui/preferences.slint:381 src/preferences.rs:31 src/preferences.rs:49 src/preferences.rs:552
 msgid "Recording"
 msgstr ""
 
@@ -367,50 +367,50 @@ msgstr ""
 msgid "Esc"
 msgstr ""
 
-#: ui/app.slint:1035
+#: ui/app.slint:1038
 msgid "Drop media here, or press Ctrl + O to open a file"
 msgstr ""
 
-#: ui/app.slint:1045
+#: ui/app.slint:1050
 msgid "Can't show the picture: video output failed to start.\nSound keeps playing. For details, turn on Settings › General › Save a log."
 msgstr ""
 
-#: ui/app.slint:1412
+#: ui/app.slint:1417
 msgid "Repeat off"
 msgstr ""
 
-#: ui/app.slint:1412
+#: ui/app.slint:1417
 msgid "Repeat all"
 msgstr ""
 
-#: ui/app.slint:1412
+#: ui/app.slint:1417
 msgid "Repeat this item"
 msgstr ""
 
-#: ui/app.slint:1446
+#: ui/app.slint:1451
 #. Keep each {} or {n}: it stands for a value.
 msgid "You already watched till {}."
 msgstr ""
 
-#: ui/app.slint:1447 src/library.rs:799
+#: ui/app.slint:1452 src/library.rs:799
 msgid "Continue Watching"
 msgstr ""
 
-#: ui/app.slint:1458
+#: ui/app.slint:1463
 #. Keep each {} or {n}: it stands for a value.
 msgid "Up next: {} · in {} s"
 msgstr ""
 
-#: ui/app.slint:1459
+#: ui/app.slint:1464
 msgid "Play Now"
 msgstr ""
 
-#: ui/app.slint:1603
+#: ui/app.slint:1608
 #. Keep each {} or {n}: it stands for a value.
 msgid "Saved playlist “{}”"
 msgstr ""
 
-#: ui/app.slint:1605
+#: ui/app.slint:1610
 msgid "Couldn't save the playlist"
 msgstr ""
 
@@ -482,7 +482,7 @@ msgstr ""
 msgid "Music"
 msgstr ""
 
-#: ui/library.slint:608 ui/preferences.slint:376 src/library.rs:1066 src/library.rs:1068 src/library.rs:1073 src/preferences.rs:29 src/preferences.rs:47 src/preferences.rs:348
+#: ui/library.slint:608 ui/preferences.slint:379 src/library.rs:1066 src/library.rs:1068 src/library.rs:1073 src/preferences.rs:29 src/preferences.rs:47 src/preferences.rs:348
 msgid "Network"
 msgstr ""
 
@@ -506,119 +506,119 @@ msgstr ""
 msgid "List View"
 msgstr ""
 
-#: ui/onboarding.slint:319
+#: ui/onboarding.slint:322
 msgid "Welcome to Ferricone!"
 msgstr ""
 
-#: ui/onboarding.slint:329
+#: ui/onboarding.slint:332
 msgid "Ferricone is a free, open media player built on VLC's engine. It plays most video and audio files, network streams and subtitles, and keeps your library close at hand."
 msgstr ""
 
-#: ui/onboarding.slint:343
+#: ui/onboarding.slint:346
 msgid "Choose a Media Folder to get started with"
 msgstr ""
 
-#: ui/onboarding.slint:356
+#: ui/onboarding.slint:359
 msgid "No folder: add one later from the library"
 msgstr ""
 
-#: ui/onboarding.slint:380
+#: ui/onboarding.slint:383
 msgid "Select your preferred theme and color."
 msgstr ""
 
-#: ui/onboarding.slint:391 src/preferences.rs:167
+#: ui/onboarding.slint:394 src/preferences.rs:167
 msgid "Light"
 msgstr ""
 
-#: ui/onboarding.slint:398 src/preferences.rs:167
+#: ui/onboarding.slint:401 src/preferences.rs:167
 msgid "Dark"
 msgstr ""
 
-#: ui/onboarding.slint:405 ui/preferences.slint:375 src/preferences.rs:167 src/preferences.rs:177
+#: ui/onboarding.slint:408 ui/preferences.slint:378 src/preferences.rs:167 src/preferences.rs:177
 msgid "System"
 msgstr ""
 
-#: ui/onboarding.slint:421 src/preferences.rs:157
+#: ui/onboarding.slint:424 src/preferences.rs:157
 msgid "Use Omarchy theme colors"
 msgstr ""
 
-#: ui/onboarding.slint:423
+#: ui/onboarding.slint:426
 msgid "Colors follow your Omarchy theme"
 msgstr ""
 
-#: ui/onboarding.slint:423
+#: ui/onboarding.slint:426
 msgid "Pick a theme and color here instead"
 msgstr ""
 
-#: ui/onboarding.slint:444
+#: ui/onboarding.slint:447
 msgid "Learn the basic keyboard shortcuts."
 msgstr ""
 
-#: ui/onboarding.slint:456
+#: ui/onboarding.slint:459
 msgid "Play / Pause"
 msgstr ""
 
-#: ui/onboarding.slint:457
+#: ui/onboarding.slint:460
 msgid "Seek Backward / Forward"
 msgstr ""
 
-#: ui/onboarding.slint:458
+#: ui/onboarding.slint:461
 msgid "Previous / Next Item"
 msgstr ""
 
-#: ui/onboarding.slint:459
+#: ui/onboarding.slint:462
 msgid "Cycle Subtitle Track"
 msgstr ""
 
-#: ui/onboarding.slint:460
+#: ui/onboarding.slint:463
 msgid "Cycle Audio Track"
 msgstr ""
 
-#: ui/onboarding.slint:462 ui/onboarding.slint:471
+#: ui/onboarding.slint:465 ui/onboarding.slint:474
 msgid "Toggle Fullscreen"
 msgstr ""
 
-#: ui/onboarding.slint:463 ui/onboarding.slint:472
+#: ui/onboarding.slint:466 ui/onboarding.slint:475
 msgid "Increase / Decrease Volume"
 msgstr ""
 
-#: ui/onboarding.slint:464 ui/onboarding.slint:473 src/shortcuts.rs:39
+#: ui/onboarding.slint:467 ui/onboarding.slint:476 src/shortcuts.rs:39
 msgid "Mute"
 msgstr ""
 
-#: ui/onboarding.slint:465 ui/onboarding.slint:474
+#: ui/onboarding.slint:468 ui/onboarding.slint:477
 msgid "Slower / Faster"
 msgstr ""
 
-#: ui/onboarding.slint:467 ui/onboarding.slint:476
+#: ui/onboarding.slint:470 ui/onboarding.slint:479
 msgid "Hide the Interface"
 msgstr ""
 
-#: ui/onboarding.slint:467 ui/onboarding.slint:476
+#: ui/onboarding.slint:470 ui/onboarding.slint:479
 msgid "Ctrl"
 msgstr ""
 
-#: ui/onboarding.slint:535
+#: ui/onboarding.slint:538
 msgid "Find more in the right-click and ⋯ menus."
 msgstr ""
 
-#: ui/onboarding.slint:545
+#: ui/onboarding.slint:548
 msgid "Back"
 msgstr ""
 
-#: ui/onboarding.slint:553
+#: ui/onboarding.slint:556
 msgid "Done"
 msgstr ""
 
-#: ui/onboarding.slint:553
+#: ui/onboarding.slint:556
 msgid "Finish"
 msgstr ""
 
-#: ui/onboarding.slint:553
+#: ui/onboarding.slint:556
 msgid "Next"
 msgstr ""
 
-#: ui/panels.slint:150 ui/preferences.slint:373 ui/settings.slint:664 src/addsubs.rs:684 src/preferences.rs:27
+#: ui/panels.slint:150 ui/preferences.slint:376 ui/settings.slint:676 src/addsubs.rs:684 src/preferences.rs:27
 msgid "Subtitles"
 msgstr ""
 
@@ -657,348 +657,348 @@ msgstr[1] ""
 msgid "Ctrl + B marks the moment playing."
 msgstr ""
 
-#: ui/panels.slint:528
+#: ui/panels.slint:529
 msgid "This item has no chapters."
 msgstr ""
 
-#: ui/pickers.slint:184
+#: ui/pickers.slint:186
 msgid "Select Color"
 msgstr ""
 
-#: ui/pickers.slint:191
+#: ui/pickers.slint:193
 msgid "Select"
 msgstr ""
 
-#: ui/pickers.slint:194
+#: ui/pickers.slint:196
 msgid "Grid"
 msgstr ""
 
-#: ui/pickers.slint:194
+#: ui/pickers.slint:196
 msgid "Spectrum"
 msgstr ""
 
-#: ui/pickers.slint:222
+#: ui/pickers.slint:224
 msgid "Custom"
 msgstr ""
 
-#: ui/pickers.slint:372
+#: ui/pickers.slint:374
 msgid "Opacity"
 msgstr ""
 
-#: ui/pickers.slint:402
+#: ui/pickers.slint:404
 #. Keep each {} or {n}: it stands for a value.
 msgid "{} %"
 msgstr ""
 
-#: ui/pickers.slint:531
+#: ui/pickers.slint:533
 msgid "Search fonts"
 msgstr ""
 
-#: ui/pickers.slint:562
+#: ui/pickers.slint:564
 msgid "Aa"
 msgstr ""
 
-#: ui/pickers.slint:574
+#: ui/pickers.slint:576
 msgid "No installed family matches; Enter uses the name as typed."
 msgstr ""
 
-#: ui/preferences.slint:364
+#: ui/preferences.slint:367
 msgid "App"
 msgstr ""
 
-#: ui/preferences.slint:365 src/preferences.rs:20
+#: ui/preferences.slint:368 src/preferences.rs:20
 msgid "General"
 msgstr ""
 
-#: ui/preferences.slint:366 src/preferences.rs:21
+#: ui/preferences.slint:369 src/preferences.rs:21
 msgid "Interface"
 msgstr ""
 
-#: ui/preferences.slint:367 src/preferences.rs:22
+#: ui/preferences.slint:370 src/preferences.rs:22
 msgid "Privacy"
 msgstr ""
 
-#: ui/preferences.slint:368 src/preferences.rs:23 src/preferences.rs:41
+#: ui/preferences.slint:371 src/preferences.rs:23 src/preferences.rs:41
 msgid "Controls"
 msgstr ""
 
-#: ui/preferences.slint:369
+#: ui/preferences.slint:372
 msgid "Media"
 msgstr ""
 
-#: ui/preferences.slint:374 src/preferences.rs:28 src/preferences.rs:46
+#: ui/preferences.slint:377 src/preferences.rs:28 src/preferences.rs:46
 msgid "Library"
 msgstr ""
 
-#: ui/preferences.slint:377 src/preferences.rs:30 src/preferences.rs:48
+#: ui/preferences.slint:380 src/preferences.rs:30 src/preferences.rs:48
 msgid "Performance"
 msgstr ""
 
-#: ui/preferences.slint:379 src/preferences.rs:32 src/preferences.rs:50
+#: ui/preferences.slint:382 src/preferences.rs:32 src/preferences.rs:50
 msgid "Extensions"
 msgstr ""
 
-#: ui/preferences.slint:397
+#: ui/preferences.slint:400
 msgid "No setting matches."
 msgstr ""
 
-#: ui/preferences.slint:430
+#: ui/preferences.slint:433
 msgid "Advanced Options"
 msgstr ""
 
-#: ui/settings.slint:36
+#: ui/settings.slint:24 ui/settings.slint:41
 msgid "ON"
 msgstr ""
 
-#: ui/settings.slint:36
+#: ui/settings.slint:25 ui/settings.slint:41
 msgid "OFF"
 msgstr ""
 
-#: ui/settings.slint:386
+#: ui/settings.slint:391
 msgid "Collapse Settings"
 msgstr ""
 
-#: ui/settings.slint:386
+#: ui/settings.slint:391
 msgid "Expand Settings"
 msgstr ""
 
-#: ui/settings.slint:637
+#: ui/settings.slint:648
 msgid "-10 s"
 msgstr ""
 
-#: ui/settings.slint:637 src/preferences.rs:295
+#: ui/settings.slint:648 src/preferences.rs:295
 msgid "0 s"
 msgstr ""
 
-#: ui/settings.slint:637
+#: ui/settings.slint:648
 msgid "+10 s"
 msgstr ""
 
-#: ui/settings.slint:681
+#: ui/settings.slint:693
 msgid "Show Subtitle Timeline on Seekbar"
 msgstr ""
 
-#: ui/settings.slint:688
+#: ui/settings.slint:700
 msgid "Adjust Subtitle Timing on Seekbar"
 msgstr ""
 
-#: ui/settings.slint:689
+#: ui/settings.slint:701
 msgid "Zooms in; drag a line to shift the subtitles"
 msgstr ""
 
-#: ui/settings.slint:696
+#: ui/settings.slint:708
 msgid "Show Statistics"
 msgstr ""
 
-#: ui/settings.slint:703
+#: ui/settings.slint:715
 msgid "Sleep Timer"
 msgstr ""
 
-#: ui/settings.slint:714
+#: ui/settings.slint:726
 msgid "Speed"
 msgstr ""
 
-#: ui/settings.slint:715
+#: ui/settings.slint:727
 msgid "[ and ] step it"
 msgstr ""
 
-#: ui/settings.slint:737
+#: ui/settings.slint:749
 msgid "Play On"
 msgstr ""
 
-#: ui/settings.slint:740
+#: ui/settings.slint:752
 msgid "Device"
 msgstr ""
 
-#: ui/settings.slint:741
+#: ui/settings.slint:753
 msgid "Looking for devices on the network…"
 msgstr ""
 
-#: ui/settings.slint:741
+#: ui/settings.slint:753
 msgid "Chromecast and other devices found nearby"
 msgstr ""
 
-#: ui/settings.slint:752 ui/settings.slint:824 ui/settings.slint:960
+#: ui/settings.slint:764 ui/settings.slint:836 ui/settings.slint:972
 msgid "Defaults"
 msgstr ""
 
-#: ui/settings.slint:755
+#: ui/settings.slint:767
 msgid "Flip"
 msgstr ""
 
-#: ui/settings.slint:757 ui/shortcuts.slint:37 src/addsubs.rs:347 src/controls.rs:586 src/controls.rs:667 src/settings.rs:118
+#: ui/settings.slint:769 ui/shortcuts.slint:37 src/addsubs.rs:347 src/controls.rs:586 src/controls.rs:667 src/settings.rs:118
 msgid "None"
 msgstr ""
 
-#: ui/settings.slint:757
+#: ui/settings.slint:769
 msgid "Horizontal"
 msgstr ""
 
-#: ui/settings.slint:757
+#: ui/settings.slint:769
 msgid "Vertical"
 msgstr ""
 
-#: ui/settings.slint:762
+#: ui/settings.slint:774
 msgid "Rotate"
 msgstr ""
 
-#: ui/settings.slint:769
+#: ui/settings.slint:781
 msgid "Zoom"
 msgstr ""
 
-#: ui/settings.slint:773
+#: ui/settings.slint:785
 msgid "Aspect Ratio"
 msgstr ""
 
-#: ui/settings.slint:777 ui/settings.slint:802
+#: ui/settings.slint:789 ui/settings.slint:814
 msgid "Crop"
 msgstr ""
 
-#: ui/settings.slint:782 ui/settings.slint:864
+#: ui/settings.slint:794 ui/settings.slint:876
 msgid "Filters"
 msgstr ""
 
-#: ui/settings.slint:786
+#: ui/settings.slint:798
 msgid "Essential and Colors run on the processor, so very large video may stutter while they are on."
 msgstr ""
 
-#: ui/settings.slint:791
+#: ui/settings.slint:803
 msgid "Essential"
 msgstr ""
 
-#: ui/settings.slint:812
+#: ui/settings.slint:824
 msgid "Colors"
 msgstr ""
 
-#: ui/settings.slint:827
+#: ui/settings.slint:839
 msgid "Audio Track"
 msgstr ""
 
-#: ui/settings.slint:828 ui/settings.slint:964
+#: ui/settings.slint:840 ui/settings.slint:976
 msgid "For items opened next"
 msgstr ""
 
-#: ui/settings.slint:832
+#: ui/settings.slint:844
 msgid "Audio Language"
 msgstr ""
 
-#: ui/settings.slint:833 ui/settings.slint:969
+#: ui/settings.slint:845 ui/settings.slint:981
 msgid "A code or name, e.g. en, English"
 msgstr ""
 
-#: ui/settings.slint:837
+#: ui/settings.slint:849
 msgid "Stereo Mode"
 msgstr ""
 
-#: ui/settings.slint:846 ui/settings.slint:974
+#: ui/settings.slint:858 ui/settings.slint:986
 msgid "Synchronization"
 msgstr ""
 
-#: ui/settings.slint:849
+#: ui/settings.slint:861
 msgid "Audio Track Delay"
 msgstr ""
 
-#: ui/settings.slint:850
+#: ui/settings.slint:862
 msgid "J and K step it by 50 ms"
 msgstr ""
 
-#: ui/settings.slint:867
+#: ui/settings.slint:879
 msgid "Equalizer"
 msgstr ""
 
-#: ui/settings.slint:879
+#: ui/settings.slint:891
 msgid "2 Pass"
 msgstr ""
 
-#: ui/settings.slint:880
+#: ui/settings.slint:892
 msgid "Filters twice, for a stronger effect"
 msgstr ""
 
-#: ui/settings.slint:892
+#: ui/settings.slint:904
 msgid "Compressor"
 msgstr ""
 
-#: ui/settings.slint:904
+#: ui/settings.slint:916
 msgid "Spatializer"
 msgstr ""
 
-#: ui/settings.slint:916
+#: ui/settings.slint:928
 msgid "Stereo Widener"
 msgstr ""
 
-#: ui/settings.slint:927
+#: ui/settings.slint:939
 msgid "Adjust Pitch"
 msgstr ""
 
-#: ui/settings.slint:940
+#: ui/settings.slint:952
 msgid "Subtitle Files"
 msgstr ""
 
-#: ui/settings.slint:944
+#: ui/settings.slint:956
 msgid "Files for this video, or matched for its whole folder"
 msgstr ""
 
-#: ui/settings.slint:951
+#: ui/settings.slint:963
 msgid "Add…"
 msgstr ""
 
-#: ui/settings.slint:963
+#: ui/settings.slint:975
 msgid "Subtitle Track"
 msgstr ""
 
-#: ui/settings.slint:968
+#: ui/settings.slint:980
 msgid "Subtitle Language"
 msgstr ""
 
-#: ui/settings.slint:977
+#: ui/settings.slint:989
 msgid "Subtitle Track Delay"
 msgstr ""
 
-#: ui/settings.slint:978
+#: ui/settings.slint:990
 msgid "G and H step it by 50 ms"
 msgstr ""
 
-#: ui/settings.slint:995
+#: ui/settings.slint:1007
 msgid "Changes show from the next subtitle line."
 msgstr ""
 
-#: ui/settings.slint:1001
+#: ui/settings.slint:1013
 msgid "Subtitle Font"
 msgstr ""
 
-#: ui/settings.slint:1002
+#: ui/settings.slint:1014
 msgid "Type to search the installed fonts"
 msgstr ""
 
-#: ui/settings.slint:1006
+#: ui/settings.slint:1018
 msgid "Text Color"
 msgstr ""
 
-#: ui/settings.slint:1010
+#: ui/settings.slint:1022
 msgid "Outline Color"
 msgstr ""
 
-#: ui/settings.slint:1014
+#: ui/settings.slint:1026
 msgid "Subtitle Offset"
 msgstr ""
 
-#: ui/settings.slint:1015
+#: ui/settings.slint:1027
 msgid "Pixels up from the bottom"
 msgstr ""
 
-#: ui/settings.slint:1019
+#: ui/settings.slint:1031
 msgid "Font Size"
 msgstr ""
 
-#: ui/settings.slint:1028
+#: ui/settings.slint:1040
 msgid "Outline Thickness"
 msgstr ""
 
-#: ui/settings.slint:1037
+#: ui/settings.slint:1049
 msgid "Background Opacity"
 msgstr ""
 
-#: ui/settings.slint:1073
+#: ui/settings.slint:1085
 msgid "Open Advanced Settings"
 msgstr ""
 
@@ -2061,55 +2061,55 @@ msgstr ""
 msgid "This Folder: {}"
 msgstr ""
 
-#: src/settings.rs:375 src/settings.rs:807
+#: src/settings.rs:379 src/settings.rs:806
 #. Keep each {} or {n}: it stands for a value.
 msgid "Speed {}x"
 msgstr ""
 
-#: src/settings.rs:405
+#: src/settings.rs:409
 #. Keep each {} or {n}: it stands for a value.
 msgid "Audio delay {}"
 msgstr ""
 
-#: src/settings.rs:435 src/subtimeline.rs:212
+#: src/settings.rs:439 src/subtimeline.rs:212
 #. Keep each {} or {n}: it stands for a value.
 msgid "Subtitle delay {}"
 msgstr ""
 
-#: src/settings.rs:669
+#: src/settings.rs:668
 msgid "Applies to the next item opened"
 msgstr ""
 
-#: src/settings.rs:737
+#: src/settings.rs:736
 #. Keep each {} or {n}: it stands for a value.
 msgid "Settings now stick to “{}”"
 msgstr ""
 
-#: src/settings.rs:740
+#: src/settings.rs:739
 #. Keep each {} or {n}: it stands for a value.
 msgid "“{}” uses the default preset"
 msgstr ""
 
-#: src/settings.rs:765
+#: src/settings.rs:764
 msgid "Sleep timer: paused"
 msgstr ""
 
-#: src/settings.rs:799
+#: src/settings.rs:798
 #. Keep each {} or {n}: it stands for a value.
 msgid "Video {} × {}"
 msgstr ""
 
-#: src/settings.rs:802
+#: src/settings.rs:801
 #. Keep each {} or {n}: it stands for a value.
 msgid "Frames decoded {}"
 msgstr ""
 
-#: src/settings.rs:803
+#: src/settings.rs:802
 #. Keep each {} or {n}: it stands for a value.
 msgid "Frames shown {}"
 msgstr ""
 
-#: src/settings.rs:804
+#: src/settings.rs:803
 #. Keep each {} or {n}: it stands for a value.
 msgid "Late {} · lost {}"
 msgstr ""
@@ -2456,3 +2456,27 @@ msgid "{n} day ago"
 msgid_plural "{n} days ago"
 msgstr[0] ""
 msgstr[1] ""
+
+#: src/video_fx.rs:416
+msgid "Fit to Window"
+msgstr ""
+
+#: src/video_fx.rs:417
+msgid "1:4 Quarter"
+msgstr ""
+
+#: src/video_fx.rs:418
+msgid "1:2 Half"
+msgstr ""
+
+#: src/video_fx.rs:419
+msgid "1:1 Original"
+msgstr ""
+
+#: src/video_fx.rs:420
+msgid "2:1 Double"
+msgstr ""
+
+#: src/video_fx.rs:426
+msgid "Default"
+msgstr ""

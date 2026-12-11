@@ -17,13 +17,13 @@ component Button inherits Rectangle {
     in property <bool> primary;
     callback clicked();
 
-    width: 100px;
+    width: max(100px, label.preferred-width + 24px);
     height: 32px;
     border-radius: 6px;
     background: root.primary
         ? (touch.has-hover ? Theme.accent-bright : Theme.accent-main)
         : (touch.has-hover ? Theme.bg-a1 : Theme.bg-a3);
-    Text {
+    label := Text {
         text: root.text;
         font-size: 16px;
         font-weight: 600;
@@ -121,7 +121,8 @@ component Key inherits Rectangle {
     label := Text { text: root.text; font-size: 16px; font-weight: 300; color: Theme.fg-1; }
 }
 
-// A shortcut row: the label (220 wide, Inter 16 Light FG/A1) and its keys;
+// A shortcut row: the label (220 wide, Inter 16 Light FG/A1, two lines at
+// most) and its keys;
 // two keys read "A / B".
 component Shortcut inherits HorizontalLayout {
     in property <string> label;
@@ -136,6 +137,8 @@ component Shortcut inherits HorizontalLayout {
         font-weight: 300;
         color: Theme.fg-a1;
         vertical-alignment: center;
+        wrap: word-wrap;
+        overflow: elide;
     }
     HorizontalLayout {
         spacing: 10px;

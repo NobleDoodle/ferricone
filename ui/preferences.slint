@@ -55,10 +55,13 @@ component NavEntry inherits Rectangle {
         spacing: 8px;
         Icon { icon: root.icon; y: (parent.height - self.height) / 2; }
         Text {
+            horizontal-stretch: 1;
+            min-width: 0;
             text: root.text;
             font-size: 14px;
             color: root.chosen ? Theme.fg-1 : Theme.fg-a2;
             vertical-alignment: center;
+            overflow: elide;
         }
     }
     touch := TouchArea { clicked => { root.clicked(); } }
@@ -295,7 +298,7 @@ export component PreferencesDialog inherits Rectangle {
                 spacing: 32px;
                 Rectangle {
                     y: 8px;
-                    width: 200px;
+                    width: 224px;
                     height: 34px;
                     border-radius: 6px;
                     background: Theme.bg-a5;
@@ -348,9 +351,9 @@ export component PreferencesDialog inherits Rectangle {
         }
 
         HorizontalLayout {
-            // Navigation.
+            // Navigation: 216 wide, up to 240 for longer translations.
             Rectangle {
-                width: 216px;
+                width: 240px;
                 VerticalLayout {
                     padding: 8px;
                     Rectangle {
