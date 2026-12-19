@@ -12,7 +12,9 @@
 //!   desktop's password prompt (pkexec).
 //!
 //! A copy built from source only points to the release page. Then Restart
-//! starts the new version.
+//! starts the new version. A copy from Kaizian's own package archive leaves
+//! updates to Kaizian, which ships each release through its updates, so
+//! Ferricone neither checks nor installs there.
 
 use crate::i18n::{n_, tr, trn};
 use crate::AppWindow;
@@ -133,7 +135,8 @@ pub fn start(app: &AppWindow) {
 /// Checks when automatic checks are on and the last was a day ago.
 pub fn check_if_due(app: &AppWindow) {
     let saved: Saved = crate::state::read(saved_path().as_deref());
-    if crate::prefs::get().check_updates
+    if install() != Install::Kaizian
+        && crate::prefs::get().check_updates
         && now().saturating_sub(saved.checked) >= DAY
         && matches!(status(), Status::Idle | Status::Current(_) | Status::Failed(..))
     {
@@ -231,6 +234,8 @@ pub enum Install {
     /// The tarball's ~/.local/opt/ferricone.
     Tarball(PathBuf),
     Deb,
+    /// A .deb from Kaizian's own archive: Kaizian updates it.
+    Kaizian,
     Rpm,
     Pacman,
     /// Built from source, or a layout this doesn't know.
@@ -282,7 +287,8 @@ fn classify(exe: &Path, appimage: Option<PathBuf>, home: Option<&Path>) -> Place
 /// Which package manager installed /opt/ferricone.
 fn system_owner() -> Install {
     if Path::new("/var/lib/dpkg/info/ferricone.list").exists() {
-        return Install::Deb;
+        let status = std::fs::read_to_string("/var/lib/dpkg/status").unwrap_or_default();
+        return if from_kaizian(&status) { Install::Kaizian } else { Install::Deb };
     }
     let pacman = std::fs::read_dir("/var/lib/pacman/local").is_ok_and(|entries| {
         entries.flatten().any(|e| {
@@ -302,6 +308,20 @@ fn system_owner() -> Install {
     if rpm { Install::Rpm } else { Install::Other }
 }
 
+/// Whether dpkg's status names the installed ferricone package at a version
+/// from Kaizian's archive, which carries Ferricone's release as
+/// `<version>-0kaizian<n>` (a .deb from GitHub has no revision).
+fn from_kaizian(dpkg_status: &str) -> bool {
+    dpkg_status.split("\n\n").any(|stanza| {
+        let field = |name: &str| {
+            stanza.lines().find_map(|line| line.strip_prefix(name).map(str::trim))
+        };
+        field("Package:") == Some("ferricone")
+            && field("Status:").is_some_and(|s| s.ends_with(" installed"))
+            && field("Version:").is_some_and(|v| v.rsplit_once('-').is_some_and(|(_, rev)| rev.contains("kaizian")))
+    })
+}
+
 /// The release file for this install on this processor.
 fn asset_suffix(install: &Install, arch: &str) -> Option<String> {
     let deb_arch = match arch {
@@ -315,8 +335,13 @@ fn asset_suffix(install: &Install, arch: &str) -> Option<String> {
         Install::Deb => format!("_{deb_arch}.deb"),
         Install::Rpm => format!(".{arch}.rpm"),
         Install::Pacman => format!("-{arch}.pkg.tar.zst"),
-        Install::Other => return None,
+        Install::Kaizian | Install::Other => return None,
     })
+}
+
+/// Whether Kaizian, not Ferricone, updates this copy (a package from its archive).
+pub fn updated_by_kaizian() -> bool {
+    install() == Install::Kaizian
 }
 
 /// Whether Update can install here, or only open the release page.
@@ -576,6 +601,7 @@ fn install_file(install: &Install, file: &Path, dir: &Path) -> Result<(), String
             })
         }
         Install::Other => Err(tr!("this copy wasn't installed from a release")),
+        Install::Kaizian => Err(tr!("Kaizian updates this copy")),
     }
 }
 
@@ -667,6 +693,9 @@ fn restart(app: &AppWindow) {
 /// ("" for none): Settings translates its buttons (src/preferences.rs).
 pub fn describe(now: u64) -> (String, &'static str) {
     let current = current();
+    if install() == Install::Kaizian {
+        return (tr!("Ferricone {} comes from Kaizian, which brings its updates.", current), "");
+    }
     let install_label = if can_install() { n_!("Update") } else { n_!("Download") };
     match status() {
         Status::Idle => (format!("Ferricone {current}"), n_!("Check now")),
@@ -704,6 +733,28 @@ fn ago(now: u64, then: u64) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_kaizian_package_is_told_by_its_revision() {
+        let stanza = |version: &str, status: &str| {
+            format!("Package: libfoo\nVersion: 1\n\nPackage: ferricone\nStatus: {status}\nVersion: {version}\n\n")
+        };
+        assert!(from_kaizian(&stanza("1.4.0-0kaizian1", "install ok installed")));
+        assert!(from_kaizian(&stanza("1.4.0~dev.2-0kaizian3", "install ok installed")));
+        // GitHub's own .deb, prerelease or not, has no revision.
+        assert!(!from_kaizian(&stanza("1.4.0", "install ok installed")));
+        assert!(!from_kaizian(&stanza("1.4.0~dev.2", "install ok installed")));
+        // A package removed but configured is not the copy running.
+        assert!(!from_kaizian(&stanza("1.4.0-0kaizian1", "deinstall ok config-files")));
+        assert!(!from_kaizian("Package: ferricone-extras\nStatus: install ok installed\nVersion: 1-0kaizian1\n"));
+        assert!(!from_kaizian(""));
+    }
+
+    #[test]
+    fn kaizian_copies_have_no_asset() {
+        assert_eq!(asset_suffix(&Install::Kaizian, "x86_64"), None);
+        assert_eq!(asset_suffix(&Install::Deb, "x86_64").as_deref(), Some("_amd64.deb"));
+    }
 
     fn gh(tag: &str, prerelease: bool) -> GitHubRelease {
         GitHubRelease {

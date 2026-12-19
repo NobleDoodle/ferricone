@@ -15,7 +15,7 @@
       <li>A library dock and full library with watched progress, music by album and artist, and saved streams</li>
       <li>A settings sidebar with presets that stick per folder</li>
       <li>A subtitle timeline on the seek bar, Add Subtitles with OpenSubtitles, and casting</li>
-      <li>Light, dark and system themes, any accent color, and Omarchy's colors where installed</li>
+      <li>Light, dark and system themes, any accent color, and Kaizian's or Omarchy's theme colors where installed</li>
     </ul>
   </description>
   <launchable type="desktop-id">io.github.nobledoodle.ferricone.desktop</launchable>

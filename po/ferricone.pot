@@ -76,7 +76,7 @@ msgstr ""
 msgid "Look Elsewhere"
 msgstr ""
 
-#: ui/addsubs.slint:134 ui/onboarding.slint:370 src/preferences.rs:564
+#: ui/addsubs.slint:134 ui/onboarding.slint:371 src/preferences.rs:576
 msgid "Browse"
 msgstr ""
 
@@ -92,7 +92,7 @@ msgstr ""
 msgid "Working…"
 msgstr ""
 
-#: ui/addsubs.slint:285 src/update.rs:670
+#: ui/addsubs.slint:285 src/update.rs:699
 msgid "Download"
 msgstr ""
 
@@ -112,7 +112,7 @@ msgstr ""
 msgid "Space"
 msgstr ""
 
-#: ui/app.slint:520 ui/onboarding.slint:464 src/preferences.rs:404 src/shortcuts.rs:28
+#: ui/app.slint:520 ui/onboarding.slint:472 src/preferences.rs:416 src/shortcuts.rs:28
 msgid "Stop"
 msgstr ""
 
@@ -128,7 +128,7 @@ msgstr ""
 msgid "Stop Recording"
 msgstr ""
 
-#: ui/app.slint:523 ui/onboarding.slint:469 ui/onboarding.slint:478 src/shortcuts.rs:35
+#: ui/app.slint:523 ui/onboarding.slint:477 ui/onboarding.slint:486 src/shortcuts.rs:35
 msgid "Record"
 msgstr ""
 
@@ -172,7 +172,7 @@ msgstr ""
 msgid "Open Media"
 msgstr ""
 
-#: ui/app.slint:532 src/preferences.rs:404 src/shortcuts.rs:58
+#: ui/app.slint:532 src/preferences.rs:416 src/shortcuts.rs:58
 msgid "Quit"
 msgstr ""
 
@@ -240,7 +240,7 @@ msgstr ""
 msgid "Keyboard Shortcuts"
 msgstr ""
 
-#: ui/app.slint:554 ui/settings.slint:1004 src/preferences.rs:217
+#: ui/app.slint:554 ui/settings.slint:1004 src/preferences.rs:229
 msgid "Appearance"
 msgstr ""
 
@@ -350,7 +350,7 @@ msgstr ""
 msgid "Recording stopped"
 msgstr ""
 
-#: ui/app.slint:898 ui/preferences.slint:381 src/preferences.rs:31 src/preferences.rs:49 src/preferences.rs:552
+#: ui/app.slint:898 ui/preferences.slint:381 src/preferences.rs:31 src/preferences.rs:49 src/preferences.rs:564
 msgid "Recording"
 msgstr ""
 
@@ -438,7 +438,7 @@ msgstr ""
 msgid "e.g., Favorite TV Channels"
 msgstr ""
 
-#: ui/dialogs.slint:193 src/preferences.rs:213 src/preferences.rs:256 src/preferences.rs:436 src/preferences.rs:445 src/preferences.rs:453 src/preferences.rs:496
+#: ui/dialogs.slint:193 src/preferences.rs:225 src/preferences.rs:268 src/preferences.rs:448 src/preferences.rs:457 src/preferences.rs:465 src/preferences.rs:508
 msgid "Open"
 msgstr ""
 
@@ -482,7 +482,7 @@ msgstr ""
 msgid "Music"
 msgstr ""
 
-#: ui/library.slint:608 ui/preferences.slint:379 src/library.rs:1066 src/library.rs:1068 src/library.rs:1073 src/preferences.rs:29 src/preferences.rs:47 src/preferences.rs:348
+#: ui/library.slint:608 ui/preferences.slint:379 src/library.rs:1066 src/library.rs:1068 src/library.rs:1073 src/preferences.rs:29 src/preferences.rs:47 src/preferences.rs:360
 msgid "Network"
 msgstr ""
 
@@ -506,115 +506,123 @@ msgstr ""
 msgid "List View"
 msgstr ""
 
-#: ui/onboarding.slint:322
+#: ui/onboarding.slint:323
 msgid "Welcome to Ferricone!"
 msgstr ""
 
-#: ui/onboarding.slint:332
+#: ui/onboarding.slint:333
 msgid "Ferricone is a free, open media player built on VLC's engine. It plays most video and audio files, network streams and subtitles, and keeps your library close at hand."
 msgstr ""
 
-#: ui/onboarding.slint:346
+#: ui/onboarding.slint:347
 msgid "Choose a Media Folder to get started with"
 msgstr ""
 
-#: ui/onboarding.slint:359
+#: ui/onboarding.slint:360
 msgid "No folder: add one later from the library"
 msgstr ""
 
-#: ui/onboarding.slint:383
+#: ui/onboarding.slint:384
 msgid "Select your preferred theme and color."
 msgstr ""
 
-#: ui/onboarding.slint:394 src/preferences.rs:167
+#: ui/onboarding.slint:395 src/preferences.rs:175
 msgid "Light"
 msgstr ""
 
-#: ui/onboarding.slint:401 src/preferences.rs:167
+#: ui/onboarding.slint:402 src/preferences.rs:175
 msgid "Dark"
 msgstr ""
 
-#: ui/onboarding.slint:408 ui/preferences.slint:378 src/preferences.rs:167 src/preferences.rs:177
+#: ui/onboarding.slint:409 ui/preferences.slint:378 src/preferences.rs:175 src/preferences.rs:185
 msgid "System"
 msgstr ""
 
-#: ui/onboarding.slint:424 src/preferences.rs:157
+#: ui/onboarding.slint:427 src/preferences.rs:159
+msgid "Use Kaizian theme colors"
+msgstr ""
+
+#: ui/onboarding.slint:427 src/preferences.rs:164
 msgid "Use Omarchy theme colors"
 msgstr ""
 
-#: ui/onboarding.slint:426
-msgid "Colors follow your Omarchy theme"
-msgstr ""
-
-#: ui/onboarding.slint:426
+#: ui/onboarding.slint:432
 msgid "Pick a theme and color here instead"
 msgstr ""
 
-#: ui/onboarding.slint:447
+#: ui/onboarding.slint:433
+msgid "Colors follow your Kaizian theme"
+msgstr ""
+
+#: ui/onboarding.slint:434
+msgid "Colors follow your Omarchy theme"
+msgstr ""
+
+#: ui/onboarding.slint:455
 msgid "Learn the basic keyboard shortcuts."
 msgstr ""
 
-#: ui/onboarding.slint:459
+#: ui/onboarding.slint:467
 msgid "Play / Pause"
 msgstr ""
 
-#: ui/onboarding.slint:460
+#: ui/onboarding.slint:468
 msgid "Seek Backward / Forward"
 msgstr ""
 
-#: ui/onboarding.slint:461
+#: ui/onboarding.slint:469
 msgid "Previous / Next Item"
 msgstr ""
 
-#: ui/onboarding.slint:462
+#: ui/onboarding.slint:470
 msgid "Cycle Subtitle Track"
 msgstr ""
 
-#: ui/onboarding.slint:463
+#: ui/onboarding.slint:471
 msgid "Cycle Audio Track"
 msgstr ""
 
-#: ui/onboarding.slint:465 ui/onboarding.slint:474
+#: ui/onboarding.slint:473 ui/onboarding.slint:482
 msgid "Toggle Fullscreen"
 msgstr ""
 
-#: ui/onboarding.slint:466 ui/onboarding.slint:475
+#: ui/onboarding.slint:474 ui/onboarding.slint:483
 msgid "Increase / Decrease Volume"
 msgstr ""
 
-#: ui/onboarding.slint:467 ui/onboarding.slint:476 src/shortcuts.rs:39
+#: ui/onboarding.slint:475 ui/onboarding.slint:484 src/shortcuts.rs:39
 msgid "Mute"
 msgstr ""
 
-#: ui/onboarding.slint:468 ui/onboarding.slint:477
+#: ui/onboarding.slint:476 ui/onboarding.slint:485
 msgid "Slower / Faster"
 msgstr ""
 
-#: ui/onboarding.slint:470 ui/onboarding.slint:479
+#: ui/onboarding.slint:478 ui/onboarding.slint:487
 msgid "Hide the Interface"
 msgstr ""
 
-#: ui/onboarding.slint:470 ui/onboarding.slint:479
+#: ui/onboarding.slint:478 ui/onboarding.slint:487
 msgid "Ctrl"
 msgstr ""
 
-#: ui/onboarding.slint:538
+#: ui/onboarding.slint:546
 msgid "Find more in the right-click and ⋯ menus."
 msgstr ""
 
-#: ui/onboarding.slint:548
+#: ui/onboarding.slint:556
 msgid "Back"
 msgstr ""
 
-#: ui/onboarding.slint:556
+#: ui/onboarding.slint:564
 msgid "Done"
 msgstr ""
 
-#: ui/onboarding.slint:556
+#: ui/onboarding.slint:564
 msgid "Finish"
 msgstr ""
 
-#: ui/onboarding.slint:556
+#: ui/onboarding.slint:564
 msgid "Next"
 msgstr ""
 
@@ -766,7 +774,7 @@ msgstr ""
 msgid "-10 s"
 msgstr ""
 
-#: ui/settings.slint:648 src/preferences.rs:295
+#: ui/settings.slint:648 src/preferences.rs:307
 msgid "0 s"
 msgstr ""
 
@@ -1216,15 +1224,15 @@ msgstr ""
 msgid "Latest Streams"
 msgstr ""
 
-#: src/library.rs:817 src/preferences.rs:506
+#: src/library.rs:817 src/preferences.rs:518
 msgid "Add a video folder"
 msgstr ""
 
-#: src/library.rs:818 src/library.rs:832 src/preferences.rs:512
+#: src/library.rs:818 src/library.rs:832 src/preferences.rs:524
 msgid "Add a music folder"
 msgstr ""
 
-#: src/library.rs:823 src/library.rs:878 src/preferences.rs:508 src/preferences.rs:514
+#: src/library.rs:823 src/library.rs:878 src/preferences.rs:520 src/preferences.rs:526
 msgid "Add"
 msgstr ""
 
@@ -1501,468 +1509,472 @@ msgstr ""
 msgid "Takes effect the next time Ferricone starts."
 msgstr ""
 
-#: src/preferences.rs:158
-msgid "Take the colors and light or dark mode of your Omarchy theme, and follow it when the theme changes."
+#: src/preferences.rs:160
+msgid "Take the colors and light or dark mode of your Kaizian theme, and follow it when the theme changes."
 msgstr ""
 
 #: src/preferences.rs:165
+msgid "Take the colors and light or dark mode of your Omarchy theme, and follow it when the theme changes."
+msgstr ""
+
+#: src/preferences.rs:173
 msgid "Theme"
 msgstr ""
 
-#: src/preferences.rs:166
+#: src/preferences.rs:174
 msgid "Dark, Light, or System to follow the desktop's light or dark setting."
 msgstr ""
 
-#: src/preferences.rs:185
+#: src/preferences.rs:193
 msgid "Language"
 msgstr ""
 
-#: src/preferences.rs:186
+#: src/preferences.rs:194
 msgid "The language of the interface. System follows the desktop's, in English when Ferricone doesn't have it."
 msgstr ""
 
-#: src/preferences.rs:193
+#: src/preferences.rs:201
 msgid "Accent color"
 msgstr ""
 
-#: src/preferences.rs:194
+#: src/preferences.rs:202
 msgid "The color of the play button, selections and progress. The last swatch picks any color."
 msgstr ""
 
-#: src/preferences.rs:202
+#: src/preferences.rs:212
 msgid "Check for updates automatically"
 msgstr ""
 
-#: src/preferences.rs:203
+#: src/preferences.rs:213
 msgid "Once a day, Ferricone asks GitHub for its newest release. Nothing about you or what you play is sent."
 msgstr ""
 
-#: src/preferences.rs:211
+#: src/preferences.rs:223
 #. Keep each {} or {n}: it stands for a value.
 msgid "What's new in {}"
 msgstr ""
 
-#: src/preferences.rs:212
+#: src/preferences.rs:224
 msgid "The release notes on GitHub."
 msgstr ""
 
-#: src/preferences.rs:218
+#: src/preferences.rs:230
 msgid "Updates"
 msgstr ""
 
-#: src/preferences.rs:220
+#: src/preferences.rs:232
 msgid "Diagnostics"
 msgstr ""
 
-#: src/preferences.rs:224
+#: src/preferences.rs:236
 msgid "Save a log"
 msgstr ""
 
-#: src/preferences.rs:225
+#: src/preferences.rs:237
 msgid "Write the player engine's messages to the log file below."
 msgstr ""
 
-#: src/preferences.rs:228
+#: src/preferences.rs:240
 msgid "Log file"
 msgstr ""
 
-#: src/preferences.rs:228
+#: src/preferences.rs:240
 msgid "Where the log is written."
 msgstr ""
 
-#: src/preferences.rs:231
+#: src/preferences.rs:243
 msgid "Log details"
 msgstr ""
 
-#: src/preferences.rs:232
+#: src/preferences.rs:244
 msgid "How much the engine reports, in the log and in a terminal."
 msgstr ""
 
-#: src/preferences.rs:233
+#: src/preferences.rs:245
 msgid "Nothing"
 msgstr ""
 
-#: src/preferences.rs:233
+#: src/preferences.rs:245
 msgid "Errors only"
 msgstr ""
 
-#: src/preferences.rs:233
+#: src/preferences.rs:245
 msgid "Errors and warnings"
 msgstr ""
 
-#: src/preferences.rs:233
+#: src/preferences.rs:245
 msgid "Everything"
 msgstr ""
 
-#: src/preferences.rs:248
+#: src/preferences.rs:260
 msgid "Additional player engine options"
 msgstr ""
 
-#: src/preferences.rs:249
+#: src/preferences.rs:261
 msgid "libVLC command-line options, separated by spaces."
 msgstr ""
 
-#: src/preferences.rs:254
+#: src/preferences.rs:266
 msgid "Open the settings folder"
 msgstr ""
 
-#: src/preferences.rs:255
+#: src/preferences.rs:267
 msgid "Where app.toml, presets.toml and library.toml are kept."
 msgstr ""
 
-#: src/preferences.rs:260
+#: src/preferences.rs:272
 msgid "Reset all settings"
 msgstr ""
 
-#: src/preferences.rs:261
+#: src/preferences.rs:273
 msgid "Puts every setting on these pages back as it was at first. The library, playlists, history and folder presets stay."
 msgstr ""
 
-#: src/preferences.rs:262
+#: src/preferences.rs:274
 msgid "Really reset?"
 msgstr ""
 
-#: src/preferences.rs:262
+#: src/preferences.rs:274
 msgid "Reset"
 msgstr ""
 
-#: src/preferences.rs:270
+#: src/preferences.rs:282
 msgid "Window"
 msgstr ""
 
-#: src/preferences.rs:273
+#: src/preferences.rs:285
 msgid "Show the file name in the title bar"
 msgstr ""
 
-#: src/preferences.rs:274
+#: src/preferences.rs:286
 msgid "Otherwise the title bar always reads Ferricone Player."
 msgstr ""
 
-#: src/preferences.rs:279
+#: src/preferences.rs:291
 msgid "Playback Controls"
 msgstr ""
 
-#: src/preferences.rs:283
+#: src/preferences.rs:295
 msgid "Auto-hide the controls"
 msgstr ""
 
-#: src/preferences.rs:284
+#: src/preferences.rs:296
 msgid "When the title and control bars slide away over the video."
 msgstr ""
 
-#: src/preferences.rs:285
+#: src/preferences.rs:297
 msgid "In fullscreen only"
 msgstr ""
 
-#: src/preferences.rs:285 src/preferences.rs:376
+#: src/preferences.rs:297 src/preferences.rs:388
 msgid "Never"
 msgstr ""
 
-#: src/preferences.rs:295 src/preferences.rs:533
+#: src/preferences.rs:307 src/preferences.rs:545
 msgid "5 s"
 msgstr ""
 
-#: src/preferences.rs:295 src/preferences.rs:533
+#: src/preferences.rs:307 src/preferences.rs:545
 msgid "10 s"
 msgstr ""
 
-#: src/preferences.rs:299
+#: src/preferences.rs:311
 msgid "Hide after"
 msgstr ""
 
-#: src/preferences.rs:300
+#: src/preferences.rs:312
 msgid "How long the pointer can rest before the bars and the pointer hide; moving it shows them again."
 msgstr ""
 
-#: src/preferences.rs:308
+#: src/preferences.rs:320
 msgid "Introduction"
 msgstr ""
 
-#: src/preferences.rs:311
+#: src/preferences.rs:323
 msgid "Show the introduction again"
 msgstr ""
 
-#: src/preferences.rs:312
+#: src/preferences.rs:324
 msgid "The welcome, theme and shortcut pages from the first start."
 msgstr ""
 
-#: src/preferences.rs:313
+#: src/preferences.rs:325
 msgid "Show"
 msgstr ""
 
-#: src/preferences.rs:319
+#: src/preferences.rs:331
 msgid "History"
 msgstr ""
 
-#: src/preferences.rs:323
+#: src/preferences.rs:335
 msgid "Save recently played items"
 msgstr ""
 
-#: src/preferences.rs:324
+#: src/preferences.rs:336
 msgid "Keeps what you play for the library's Recent, Home and watched progress."
 msgstr ""
 
-#: src/preferences.rs:329
+#: src/preferences.rs:341
 msgid "Remember the playback position"
 msgstr ""
 
-#: src/preferences.rs:330
+#: src/preferences.rs:342
 msgid "Offers to continue an item where you left it."
 msgstr ""
 
-#: src/preferences.rs:335
+#: src/preferences.rs:347
 msgid "Never remember items matching"
 msgstr ""
 
-#: src/preferences.rs:336
+#: src/preferences.rs:348
 msgid "Words, separated by commas: items whose file path or address contains one are left out of the history and positions."
 msgstr ""
 
-#: src/preferences.rs:341
+#: src/preferences.rs:353
 msgid "Clear history now"
 msgstr ""
 
-#: src/preferences.rs:342
+#: src/preferences.rs:354
 msgid "Forgets every played item and position. Playlists and the library stay."
 msgstr ""
 
-#: src/preferences.rs:343 src/preferences.rs:524
+#: src/preferences.rs:355 src/preferences.rs:536
 msgid "Clear"
 msgstr ""
 
-#: src/preferences.rs:351
+#: src/preferences.rs:363
 msgid "Fetch titles and cover art from the internet"
 msgstr ""
 
-#: src/preferences.rs:352
+#: src/preferences.rs:364
 msgid "Lets the player engine look up missing titles and covers online."
 msgstr ""
 
-#: src/preferences.rs:358
+#: src/preferences.rs:370
 msgid "Keyboard"
 msgstr ""
 
-#: src/preferences.rs:362
+#: src/preferences.rs:374
 msgid "Keyboard shortcuts"
 msgstr ""
 
-#: src/preferences.rs:363
+#: src/preferences.rs:375
 msgid "See and change the keys the player acts on."
 msgstr ""
 
-#: src/preferences.rs:364
+#: src/preferences.rs:376
 msgid "Change"
 msgstr ""
 
-#: src/preferences.rs:370
+#: src/preferences.rs:382
 msgid "Startup"
 msgstr ""
 
-#: src/preferences.rs:374
+#: src/preferences.rs:386
 msgid "Continue where you left off"
 msgstr ""
 
-#: src/preferences.rs:375
+#: src/preferences.rs:387
 msgid "Ask offers it in a pill while the item starts from the top; Always jumps there."
 msgstr ""
 
-#: src/preferences.rs:376
+#: src/preferences.rs:388
 msgid "Ask"
 msgstr ""
 
-#: src/preferences.rs:376
+#: src/preferences.rs:388
 msgid "Always"
 msgstr ""
 
-#: src/preferences.rs:385
+#: src/preferences.rs:397
 msgid "Start playing as soon as a file opens"
 msgstr ""
 
-#: src/preferences.rs:386
+#: src/preferences.rs:398
 msgid "Otherwise items open paused."
 msgstr ""
 
-#: src/preferences.rs:392
+#: src/preferences.rs:404
 msgid "Order"
 msgstr ""
 
-#: src/preferences.rs:396
+#: src/preferences.rs:408
 msgid "Stop after each item"
 msgstr ""
 
-#: src/preferences.rs:397
+#: src/preferences.rs:409
 msgid "Don't go on to the next item in the queue."
 msgstr ""
 
-#: src/preferences.rs:402
+#: src/preferences.rs:414
 msgid "When the queue ends"
 msgstr ""
 
-#: src/preferences.rs:403
+#: src/preferences.rs:415
 msgid "After the last item: offer or play the next file in its folder, stop, or quit."
 msgstr ""
 
-#: src/preferences.rs:404
+#: src/preferences.rs:416
 msgid "Offer the next in the folder"
 msgstr ""
 
-#: src/preferences.rs:404
+#: src/preferences.rs:416
 msgid "Play the next in the folder"
 msgstr ""
 
-#: src/preferences.rs:415
+#: src/preferences.rs:427
 msgid "Seeking"
 msgstr ""
 
-#: src/preferences.rs:419
+#: src/preferences.rs:431
 msgid "Seek precisely"
 msgstr ""
 
-#: src/preferences.rs:420
+#: src/preferences.rs:432
 msgid "Land on the exact moment clicked; off jumps to the nearest keyframe, which is quicker on large files."
 msgstr ""
 
-#: src/preferences.rs:425
+#: src/preferences.rs:437
 msgid "Show a thumbnail while scrubbing"
 msgstr ""
 
-#: src/preferences.rs:426
+#: src/preferences.rs:438
 msgid "The frame under the pointer above the seek bar."
 msgstr ""
 
-#: src/preferences.rs:432 src/preferences.rs:492
+#: src/preferences.rs:444 src/preferences.rs:504
 msgid "Per Folder"
 msgstr ""
 
-#: src/preferences.rs:435
+#: src/preferences.rs:447
 msgid "Speed, preferred tracks and the sleep timer are in the player's settings sidebar (the gear on the control bar), where they can be kept for a folder."
 msgstr ""
 
-#: src/preferences.rs:444
+#: src/preferences.rs:456
 msgid "Flip, rotation, zoom, aspect ratio, crop and the video filters are in the player's settings sidebar (the gear on the control bar), where they can be kept for a folder."
 msgstr ""
 
-#: src/preferences.rs:452
+#: src/preferences.rs:464
 msgid "The equalizer, compressor, spatial audio, stereo widening, pitch and delay are in the player's settings sidebar (the gear on the control bar), where they can be kept for a folder."
 msgstr ""
 
-#: src/preferences.rs:458
+#: src/preferences.rs:470
 msgid "OpenSubtitles"
 msgstr ""
 
-#: src/preferences.rs:464
+#: src/preferences.rs:476
 msgid "API key"
 msgstr ""
 
-#: src/preferences.rs:465
+#: src/preferences.rs:477
 msgid "Add Subtitles searches opensubtitles.com with it. Get a free key from your account there (API consumers); it is kept in app.toml, readable only by you."
 msgstr ""
 
-#: src/preferences.rs:471
+#: src/preferences.rs:483
 msgid "Username"
 msgstr ""
 
-#: src/preferences.rs:472
+#: src/preferences.rs:484
 msgid "Optional: logging in raises how many subtitles you can download a day."
 msgstr ""
 
-#: src/preferences.rs:477
+#: src/preferences.rs:489
 msgid "Password"
 msgstr ""
 
-#: src/preferences.rs:477
+#: src/preferences.rs:489
 msgid "Your opensubtitles.com password, kept in app.toml, readable only by you."
 msgstr ""
 
-#: src/preferences.rs:481
+#: src/preferences.rs:493
 msgid "Search language"
 msgstr ""
 
-#: src/preferences.rs:482
+#: src/preferences.rs:494
 msgid "The language Add Subtitles looks for first."
 msgstr ""
 
-#: src/preferences.rs:495
+#: src/preferences.rs:507
 msgid "Preferred subtitles, delay, font, colors, size and outline are in the player's settings sidebar (the gear on the control bar), where they can be kept for a folder."
 msgstr ""
 
-#: src/preferences.rs:502
+#: src/preferences.rs:514
 msgid "Folders"
 msgstr ""
 
-#: src/preferences.rs:507
+#: src/preferences.rs:519
 msgid "Its videos appear under Videos in the library."
 msgstr ""
 
-#: src/preferences.rs:513
+#: src/preferences.rs:525
 msgid "Its music appears under Music, read for albums, artists and genres."
 msgstr ""
 
-#: src/preferences.rs:519
+#: src/preferences.rs:531
 msgid "Thumbnails"
 msgstr ""
 
-#: src/preferences.rs:522
+#: src/preferences.rs:534
 msgid "Clear the thumbnail cache"
 msgstr ""
 
-#: src/preferences.rs:523
+#: src/preferences.rs:535
 msgid "Thumbnails are made again as the library shows them."
 msgstr ""
 
-#: src/preferences.rs:529
+#: src/preferences.rs:541
 msgid "Streaming"
 msgstr ""
 
-#: src/preferences.rs:533
+#: src/preferences.rs:545
 msgid "0.3 s"
 msgstr ""
 
-#: src/preferences.rs:537
+#: src/preferences.rs:549
 msgid "Network buffer"
 msgstr ""
 
-#: src/preferences.rs:538
+#: src/preferences.rs:550
 msgid "How much of a stream is loaded ahead. More rides out a slow connection; less starts sooner."
 msgstr ""
 
-#: src/preferences.rs:543
+#: src/preferences.rs:555
 msgid "Decoding"
 msgstr ""
 
-#: src/preferences.rs:546
+#: src/preferences.rs:558
 msgid "Hardware-accelerated decoding"
 msgstr ""
 
-#: src/preferences.rs:547
+#: src/preferences.rs:559
 msgid "Decode video on the graphics card where it can. Turn off if video shows glitches."
 msgstr ""
 
-#: src/preferences.rs:556
+#: src/preferences.rs:568
 msgid "Recordings folder"
 msgstr ""
 
-#: src/preferences.rs:557
+#: src/preferences.rs:569
 msgid "Where R and the menu's Record save to. Empty uses your Videos folder."
 msgstr ""
 
-#: src/preferences.rs:562
+#: src/preferences.rs:574
 msgid "Choose the recordings folder"
 msgstr ""
 
-#: src/preferences.rs:563
+#: src/preferences.rs:575
 msgid "Pick the folder with the file chooser instead of typing it."
 msgstr ""
 
-#: src/preferences.rs:570
+#: src/preferences.rs:582
 msgid "Add-ons and skins arrive in a later update."
 msgstr ""
 
-#: src/preferences.rs:621
+#: src/preferences.rs:633
 msgid "Search Results"
 msgstr ""
 
-#: src/preferences.rs:836
+#: src/preferences.rs:848
 msgid "Choose the Recordings Folder"
 msgstr ""
 
@@ -2251,206 +2263,215 @@ msgstr ""
 msgid "Bookmark {}"
 msgstr ""
 
-#: src/update.rs:86
+#: src/update.rs:88
 #. Keep each {} or {n}: it stands for a value.
 msgid "Update to {}"
 msgstr ""
 
-#: src/update.rs:87
+#: src/update.rs:89
 msgid "Restart to update"
 msgstr ""
 
-#: src/update.rs:198 src/update.rs:201
+#: src/update.rs:201 src/update.rs:204
 #. Keep each {} or {n}: it stands for a value.
 msgid "couldn't reach GitHub: {}"
 msgstr ""
 
-#: src/update.rs:203
+#: src/update.rs:206
 #. Keep each {} or {n}: it stands for a value.
 msgid "GitHub's answer was unreadable: {}"
 msgstr ""
 
-#: src/update.rs:394
+#: src/update.rs:419
 msgid "no package for this copy"
 msgstr ""
 
-#: src/update.rs:400
+#: src/update.rs:425
 #. Keep each {} or {n}: it stands for a value.
 msgid "the release has no {} file"
 msgstr ""
 
-#: src/update.rs:402
+#: src/update.rs:427
 msgid "the release has no SHA256SUMS"
 msgstr ""
 
-#: src/update.rs:403
+#: src/update.rs:428
 msgid "the release isn't signed"
 msgstr ""
 
-#: src/update.rs:409
+#: src/update.rs:434
 #. Keep each {} or {n}: it stands for a value.
 msgid "SHA256SUMS doesn't list {}"
 msgstr ""
 
-#: src/update.rs:413
+#: src/update.rs:438
 msgid "the AppImage has no folder"
 msgstr ""
 
-#: src/update.rs:414
+#: src/update.rs:439
 msgid "no cache folder"
 msgstr ""
 
-#: src/update.rs:444 src/update.rs:449 src/update.rs:457 src/update.rs:468
+#: src/update.rs:469 src/update.rs:474 src/update.rs:482 src/update.rs:493
 #. Keep each {} or {n}: it stands for a value.
 msgid "download failed: {}"
 msgstr ""
 
-#: src/update.rs:485
+#: src/update.rs:510
 msgid "the download doesn't match its checksum"
 msgstr ""
 
-#: src/update.rs:501 src/update.rs:505
+#: src/update.rs:526 src/update.rs:530
 msgid "the built-in release key is unreadable"
 msgstr ""
 
-#: src/update.rs:506
+#: src/update.rs:531
 msgid "the built-in release key isn't an Ed25519 key"
 msgstr ""
 
-#: src/update.rs:513
+#: src/update.rs:538
 msgid "the release's signature doesn't match Ferricone's release key"
 msgstr ""
 
-#: src/update.rs:544
+#: src/update.rs:569
 #. Keep each {} or {n}: it stands for a value.
 msgid "replacing {}: {}"
 msgstr ""
 
-#: src/update.rs:552
+#: src/update.rs:577
 #. Keep each {} or {n}: it stands for a value.
 msgid "unpacking: {}"
 msgstr ""
 
-#: src/update.rs:558
+#: src/update.rs:583
 msgid "the tarball has no install.sh"
 msgstr ""
 
-#: src/update.rs:566
+#: src/update.rs:591
 #. Keep each {} or {n}: it stands for a value.
 msgid "pkexec isn't installed. Install the update with: sudo {}"
 msgstr ""
 
-#: src/update.rs:573
+#: src/update.rs:598
 msgid "the password prompt was cancelled"
 msgstr ""
 
-#: src/update.rs:574
+#: src/update.rs:599
 #. Keep each {} or {n}: it stands for a value.
 msgid "no permission to install. Install the update with: sudo {}"
 msgstr ""
 
-#: src/update.rs:575
+#: src/update.rs:600
 #. Keep each {} or {n}: it stands for a value.
 msgid "{}. Install the update with: sudo {}"
 msgstr ""
 
-#: src/update.rs:578
+#: src/update.rs:603
 msgid "this copy wasn't installed from a release"
 msgstr ""
 
-#: src/update.rs:583
+#: src/update.rs:604
+msgid "Kaizian updates this copy"
+msgstr ""
+
+#: src/update.rs:609
 #. Keep each {} or {n}: it stands for a value.
 msgid "{} isn't installed"
 msgstr ""
 
-#: src/update.rs:605
+#: src/update.rs:631
 msgid "not a package"
 msgstr ""
 
-#: src/update.rs:660
+#: src/update.rs:686
 #. Keep each {} or {n}: it stands for a value.
 msgid "couldn't start {}: {}"
 msgstr ""
 
-#: src/update.rs:670
+#: src/update.rs:697
+#. Keep each {} or {n}: it stands for a value.
+msgid "Ferricone {} comes from Kaizian, which brings its updates."
+msgstr ""
+
+#: src/update.rs:699
 msgid "Update"
 msgstr ""
 
-#: src/update.rs:672 src/update.rs:676 src/update.rs:691
+#: src/update.rs:701 src/update.rs:705 src/update.rs:720
 msgid "Check now"
 msgstr ""
 
-#: src/update.rs:673
+#: src/update.rs:702
 msgid "Checking for updates…"
 msgstr ""
 
-#: src/update.rs:675
+#: src/update.rs:704
 #. Keep each {} or {n}: it stands for a value.
 msgid "Ferricone {} is up to date. Checked {}."
 msgstr ""
 
-#: src/update.rs:678
+#: src/update.rs:707
 #. Keep each {} or {n}: it stands for a value.
 msgid "Ferricone {} is available. You have {}."
 msgstr ""
 
-#: src/update.rs:679
+#: src/update.rs:708
 #. Keep each {} or {n}: it stands for a value.
 msgid "Downloading Ferricone {}… {} %"
 msgstr ""
 
-#: src/update.rs:683
+#: src/update.rs:712
 #. Keep each {} or {n}: it stands for a value.
 msgid "Installing Ferricone {}: confirm with your password…"
 msgstr ""
 
-#: src/update.rs:685
+#: src/update.rs:714
 #. Keep each {} or {n}: it stands for a value.
 msgid "Installing Ferricone {}…"
 msgstr ""
 
-#: src/update.rs:689
+#: src/update.rs:718
 #. Keep each {} or {n}: it stands for a value.
 msgid "Ferricone {} is installed. Restart to use it."
 msgstr ""
 
-#: src/update.rs:689
+#: src/update.rs:718
 msgid "Restart"
 msgstr ""
 
-#: src/update.rs:690
+#: src/update.rs:719
 #. Keep each {} or {n}: it stands for a value.
 msgid "Couldn't update: {}."
 msgstr ""
 
-#: src/update.rs:690
+#: src/update.rs:719
 msgid "Try again"
 msgstr ""
 
-#: src/update.rs:691
+#: src/update.rs:720
 #. Keep each {} or {n}: it stands for a value.
 msgid "Couldn't check for updates: {}."
 msgstr ""
 
-#: src/update.rs:697
+#: src/update.rs:726
 msgid "just now"
 msgstr ""
 
-#: src/update.rs:698
+#: src/update.rs:727
 #. Keep each {} or {n}: it stands for a value.
 msgid "{n} minute ago"
 msgid_plural "{n} minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/update.rs:699
+#: src/update.rs:728
 #. Keep each {} or {n}: it stands for a value.
 msgid "{n} hour ago"
 msgid_plural "{n} hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/update.rs:700
+#: src/update.rs:729
 #. Keep each {} or {n}: it stands for a value.
 msgid "{n} day ago"
 msgid_plural "{n} days ago"

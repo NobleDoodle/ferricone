@@ -1,6 +1,7 @@
 // Design tokens: the Figma file's color styles (plan §2). The defaults are the
 // design's Dark palette; src/theme.rs writes Light, the chosen accent, or
-// Omarchy's colors over them. No other .slint file may contain a hex color.
+// Kaizian's or Omarchy's theme colors over them. No other .slint file may
+// contain a hex color.
 export global Theme {
     // Surfaces
     in-out property <color> bg-b2: #090909;          // seek track, tab strip, inputs
@@ -50,17 +51,20 @@ export global Theme {
 }
 
 // The appearance choices (src/theme.rs): Light 0, Dark 1 or System 2, the
-// accent, and Omarchy's colors where it is installed.
+// accent, and the desktop's theme colors where Kaizian or Omarchy is installed.
 export global Appearance {
     in property <int> mode: 1;
     in property <color> accent: #d37918;
     in property <[color]> accents;
     // The accent is none of `accents`.
     in property <bool> custom-accent;
-    in property <bool> omarchy-available;
-    // Omarchy's colors are in use: the mode and accent are its theme's.
-    in property <bool> omarchy;
+    // Kaizian's or Omarchy's current theme is there to follow.
+    in property <bool> desktop-theme-available;
+    // Which: "Kaizian" or "Omarchy" (empty without either).
+    in property <string> desktop-name;
+    // The desktop theme's colors are in use: the mode and accent are its own.
+    in property <bool> desktop-theme;
     callback set-mode(int);
     callback set-accent(color);
-    callback set-omarchy(bool);
+    callback set-desktop-theme(bool);
 }

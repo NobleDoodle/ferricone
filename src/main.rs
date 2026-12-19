@@ -11,6 +11,7 @@ mod chrome;
 #[cfg(target_os = "linux")]
 mod popup;
 mod controls;
+mod desktop;
 mod diag;
 mod drop;
 mod i18n;
