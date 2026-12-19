@@ -2,7 +2,8 @@
 // on first run: 0 Welcome (the logo, Inter 32 Light, a media folder to start
 // with), 1 theme and color (over a small player that takes the colors as
 // they are picked: Light / Dark / System tiles, the design's nine accents
-// and any color, and Omarchy's colors where it is installed), 2 the basic
+// and any color, and Kaizian's or Omarchy's theme colors where one is
+// installed), 2 the basic
 // keyboard shortcuts. Back and Next/Finish sit bottom right, step dots at
 // the bottom. `only` shows one step alone (the ⋯ menu's Appearance and
 // Keyboard Shortcuts), with Done.
@@ -244,7 +245,7 @@ export component Onboarding inherits Rectangle {
     // Finish (or Done): Rust saves that it was seen and adds the folder.
     callback finish();
 
-    property <bool> omarchy: Appearance.omarchy;
+    property <bool> desktop-theme: Appearance.desktop-theme;
     property <bool> custom-accent: Appearance.custom-accent;
     // Narrower than the design's 1090: the shortcuts go to one column.
     property <bool> narrow: root.width < 900px;
@@ -393,27 +394,27 @@ export component Onboarding inherits Rectangle {
                             ThemeTile {
                                 text: @tr("Light");
                                 look: 0;
-                                chosen: !root.omarchy && Appearance.mode == 0;
-                                enabled: !root.omarchy;
+                                chosen: !root.desktop-theme && Appearance.mode == 0;
+                                enabled: !root.desktop-theme;
                                 clicked => { Appearance.set-mode(0); }
                             }
                             ThemeTile {
                                 text: @tr("Dark");
                                 look: 1;
-                                chosen: !root.omarchy && Appearance.mode == 1;
-                                enabled: !root.omarchy;
+                                chosen: !root.desktop-theme && Appearance.mode == 1;
+                                enabled: !root.desktop-theme;
                                 clicked => { Appearance.set-mode(1); }
                             }
                             ThemeTile {
                                 text: @tr("System");
                                 look: 2;
-                                chosen: !root.omarchy && Appearance.mode == 2;
-                                enabled: !root.omarchy;
+                                chosen: !root.desktop-theme && Appearance.mode == 2;
+                                enabled: !root.desktop-theme;
                                 clicked => { Appearance.set-mode(2); }
                             }
                         }
-                        // Omarchy's colors, where it is installed.
-                        if Appearance.omarchy-available: HorizontalLayout {
+                        // Kaizian's or Omarchy's theme colors, where one is installed.
+                        if Appearance.desktop-theme-available: HorizontalLayout {
                             alignment: center;
                             HorizontalLayout {
                                 width: min(420px, root.width - 80px);
@@ -421,9 +422,16 @@ export component Onboarding inherits Rectangle {
                                 VerticalLayout {
                                     horizontal-stretch: 1;
                                     alignment: center;
-                                    Text { text: @tr("Use Omarchy theme colors"); font-size: 16px; color: Theme.fg-a1; }
+                                    // One string per desktop, so a translation can inflect the name.
                                     Text {
-                                        text: root.omarchy ? @tr("Colors follow your Omarchy theme") : @tr("Pick a theme and color here instead");
+                                        text: Appearance.desktop-name == "Kaizian" ? @tr("Use Kaizian theme colors") : @tr("Use Omarchy theme colors");
+                                        font-size: 16px;
+                                        color: Theme.fg-a1;
+                                    }
+                                    Text {
+                                        text: !root.desktop-theme ? @tr("Pick a theme and color here instead")
+                                            : Appearance.desktop-name == "Kaizian" ? @tr("Colors follow your Kaizian theme")
+                                            : @tr("Colors follow your Omarchy theme");
                                         font-size: 12px;
                                         color: Theme.fg-a3;
                                     }
@@ -431,8 +439,8 @@ export component Onboarding inherits Rectangle {
                                 VerticalLayout {
                                     alignment: center;
                                     Toggle {
-                                        on: root.omarchy;
-                                        toggled(on) => { Appearance.set-omarchy(on); }
+                                        on: root.desktop-theme;
+                                        toggled(on) => { Appearance.set-desktop-theme(on); }
                                     }
                                 }
                             }
@@ -498,8 +506,8 @@ export component Onboarding inherits Rectangle {
                 for swatch in Appearance.accents: AccentDot {
                     size: root.dot;
                     swatch: swatch;
-                    chosen: !root.omarchy && Appearance.accent == swatch;
-                    enabled: !root.omarchy;
+                    chosen: !root.desktop-theme && Appearance.accent == swatch;
+                    enabled: !root.desktop-theme;
                     clicked => { Appearance.set-accent(swatch); }
                 }
                 Rectangle {
@@ -507,15 +515,15 @@ export component Onboarding inherits Rectangle {
                     AccentDot {
                         size: root.dot;
                         swatch: root.custom-accent ? Appearance.accent : Theme.bg-a3;
-                        chosen: !root.omarchy && root.custom-accent;
-                        enabled: !root.omarchy;
+                        chosen: !root.desktop-theme && root.custom-accent;
+                        enabled: !root.desktop-theme;
                         clicked => { picker.show(); }
                     }
                     if !root.custom-accent: Text {
                         text: "+";
                         font-size: root.dot * 0.34;
                         color: Theme.fg-a2;
-                        opacity: root.omarchy ? 0.4 : 1;
+                        opacity: root.desktop-theme ? 0.4 : 1;
                     }
                     picker := PopupWindow {
                         x: 0;

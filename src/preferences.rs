@@ -146,18 +146,26 @@ const CACHE_MAX: f32 = 10_000.0;
 
 fn pages(app: &AppWindow, page: usize, state: &State) -> Vec<SettingGroup> {
     let p = prefs::get();
-    let omarchy = app.global::<crate::Appearance>().get_omarchy_available();
-    let follows_omarchy = omarchy && p.omarchy;
+    let appearance_global = app.global::<crate::Appearance>();
+    let desktop_theme = appearance_global.get_desktop_theme_available();
+    let follows_desktop = desktop_theme && p.desktop_theme;
     match page {
         0 => {
             let mut appearance = Vec::new();
-            if omarchy {
-                appearance.push(toggle(
-                    "omarchy",
-                    n_!("Use Omarchy theme colors"),
-                    n_!("Take the colors and light or dark mode of your Omarchy theme, and follow it when the theme changes."),
-                    p.omarchy,
-                ));
+            if desktop_theme {
+                // One string per desktop, so a translation can inflect the name.
+                let (label, description) = if appearance_global.get_desktop_name() == "Kaizian" {
+                    (
+                        n_!("Use Kaizian theme colors"),
+                        n_!("Take the colors and light or dark mode of your Kaizian theme, and follow it when the theme changes."),
+                    )
+                } else {
+                    (
+                        n_!("Use Omarchy theme colors"),
+                        n_!("Take the colors and light or dark mode of your Omarchy theme, and follow it when the theme changes."),
+                    )
+                };
+                appearance.push(toggle("desktop-theme", label, description, p.desktop_theme));
             }
             appearance.push(disabled(
                 segmented(
@@ -171,7 +179,7 @@ fn pages(app: &AppWindow, page: usize, state: &State) -> Vec<SettingGroup> {
                         Mode::System => 2,
                     },
                 ),
-                follows_omarchy,
+                follows_desktop,
             ));
             let languages = crate::i18n::languages();
             let mut names = vec![t(n_!("System")).into_owned()];
@@ -193,15 +201,19 @@ fn pages(app: &AppWindow, page: usize, state: &State) -> Vec<SettingGroup> {
                     n_!("Accent color"),
                     n_!("The color of the play button, selections and progress. The last swatch picks any color."),
                 ),
-                follows_omarchy,
+                follows_desktop,
             ));
             let (status, action) = crate::update::describe(now());
             let mut updates = vec![
-                toggle(
-                    "check-updates",
-                    n_!("Check for updates automatically"),
-                    n_!("Once a day, Ferricone asks GitHub for its newest release. Nothing about you or what you play is sent."),
-                    p.check_updates,
+                // Off and greyed out where Kaizian brings the updates: nothing is checked there.
+                disabled(
+                    toggle(
+                        "check-updates",
+                        n_!("Check for updates automatically"),
+                        n_!("Once a day, Ferricone asks GitHub for its newest release. Nothing about you or what you play is sent."),
+                        p.check_updates && !crate::update::updated_by_kaizian(),
+                    ),
+                    crate::update::updated_by_kaizian(),
                 ),
                 note("update", &status, action),
             ];
@@ -683,7 +695,7 @@ pub fn connect(app: &AppWindow, session: &Shared) {
     app.on_prefs_toggled(move |id, on| {
         let Some(app) = ui.upgrade() else { return };
         match id.as_str() {
-            "omarchy" => app.global::<crate::Appearance>().invoke_set_omarchy(on),
+            "desktop-theme" => app.global::<crate::Appearance>().invoke_set_desktop_theme(on),
             id => prefs::update(|p| match id {
                 "log" => p.log = on,
                 "check-updates" => p.check_updates = on,

@@ -2,10 +2,10 @@
 //! (ui/theme.slint) are the design's Dark palette; the Figma file's Light set
 //! is `light()`. The user picks Light, Dark or System (the desktop's
 //! preference, through the XDG settings portal) and an accent: one of the
-//! design's nine, or any color. Where Omarchy is installed, "Use Omarchy
-//! colors" instead takes its `colors.toml`, key by key over Dark or Light (by
-//! its `light.mode`), and follows its theme switches. The choices are kept in
-//! prefs (`app.toml`).
+//! design's nine, or any color. Where Kaizian or Omarchy is installed, "Use
+//! Kaizian (Omarchy) theme colors" instead takes its current theme's
+//! `colors.toml`, key by key over Dark or Light (by the theme's mode), and
+//! follows its theme switches. The choices are kept in prefs (`app.toml`).
 
 use crate::{
     Appearance, AppWindow, Theme,
@@ -90,9 +90,13 @@ struct Palette {
 }
 
 impl Palette {
-    #[cfg(target_os = "linux")]
+    #[cfg(all(target_os = "linux", test))]
     fn parse(text: &str) -> Self {
-        let table: toml::Table = text.parse().unwrap_or_default();
+        Self::from_table(&text.parse().unwrap_or_default())
+    }
+
+    #[cfg(target_os = "linux")]
+    fn from_table(table: &toml::Table) -> Self {
         let get = |key| table.get(key).and_then(toml::Value::as_str).and_then(hex);
         Self {
             accent: get("accent"),
@@ -181,6 +185,26 @@ impl Palette {
         }
         t
     }
+}
+
+/// Whether a desktop theme is light, as Kaizian's kaizian-theme-color decides
+/// it: its `mode` key ("light" or "dark"), the older `theme_type`, a
+/// `light.mode` file beside it (Omarchy's marker), else a background brighter
+/// than mid-gray. Dark when nothing says.
+#[cfg(target_os = "linux")]
+fn theme_is_light(table: &toml::Table, light_mode_file: bool) -> bool {
+    let word = |key| table.get(key).and_then(toml::Value::as_str).map(str::to_ascii_lowercase);
+    if let Some(mode) = word("mode").or_else(|| word("theme_type")) {
+        return mode == "light";
+    }
+    if light_mode_file {
+        return true;
+    }
+    table
+        .get("background")
+        .and_then(toml::Value::as_str)
+        .and_then(hex)
+        .is_some_and(|bg| u32::from(bg.red()) + u32::from(bg.green()) + u32::from(bg.blue()) > 382)
 }
 
 /// The design's accents (Figma `Onboarding`): orange, red, gold, green, cyan,
@@ -274,8 +298,8 @@ pub fn mode_from_index(i: i32) -> Mode {
 /// are in prefs).
 struct State {
     dark: Tokens,
-    /// Omarchy's colors and whether its theme is light, when installed.
-    omarchy: Option<(Palette, bool)>,
+    /// The desktop's current theme (Kaizian's or Omarchy's), when it has one.
+    desktop: Option<DesktopTheme>,
     /// The desktop prefers light (System mode).
     system_light: bool,
 }
@@ -287,11 +311,11 @@ thread_local! {
 impl State {
     fn tokens(&self) -> Tokens {
         let prefs = prefs::get();
-        if prefs.omarchy
-            && let Some((palette, is_light)) = &self.omarchy
+        if prefs.desktop_theme
+            && let Some(DesktopTheme { palette, light: is_light, .. }) = &self.desktop
         {
             let base = if *is_light { light(&self.dark) } else { self.dark };
-            // Omarchy themes all set an accent; without one, keep ours.
+            // Kaizian and Omarchy themes all set an accent; without one, keep ours.
             let base = match palette.accent {
                 Some(_) => base,
                 None => with_accent(base, self.accent(), *is_light),
@@ -320,8 +344,9 @@ impl State {
         a.set_accent(self.accent());
         let accent = self.accent();
         a.set_custom_accent(!ACCENTS.iter().any(|&v| rgb(v) == accent));
-        a.set_omarchy_available(self.omarchy.is_some());
-        a.set_omarchy(prefs.omarchy && self.omarchy.is_some());
+        a.set_desktop_theme_available(self.desktop.is_some());
+        a.set_desktop_theme(prefs.desktop_theme && self.desktop.is_some());
+        a.set_desktop_name(self.desktop.as_ref().map_or("", |d| d.desktop.name()).into());
     }
 }
 
@@ -340,12 +365,13 @@ pub fn copy_to_menu(app: &AppWindow, menu: &crate::MenuWindow) {
     Tokens::read(&app.global::<Theme>()).write(&menu.global::<Theme>());
 }
 
-/// Applies the saved appearance and follows the desktop and Omarchy.
+/// Applies the saved appearance and follows the desktop's light or dark
+/// setting and its theme (Kaizian's or Omarchy's).
 pub fn start(app: &AppWindow) {
     let dark = Tokens::read(&app.global::<Theme>());
     let state = State {
         dark,
-        omarchy: omarchy::read(),
+        desktop: desktop_theme::read(),
         // Until the portal answers (it says dark only if the desktop is).
         system_light: true,
     };
@@ -373,14 +399,14 @@ pub fn start(app: &AppWindow) {
         }
     });
     let ui = app.as_weak();
-    a.on_set_omarchy(move |on| {
+    a.on_set_desktop_theme(move |on| {
         if let Some(app) = ui.upgrade() {
-            prefs::update(|p| p.omarchy = on);
+            prefs::update(|p| p.desktop_theme = on);
             redraw(&app);
         }
     });
 
-    omarchy::follow(app, |app, read| with_state(app, |s| s.omarchy = read));
+    desktop_theme::follow(app, |app, read| with_state(app, |s| s.desktop = read));
     portal::follow(app, |app, light| with_state(app, |s| s.system_light = light));
 }
 
@@ -406,40 +432,58 @@ fn hex(s: &str) -> Option<Color> {
     Some(Color::from_rgb_u8((v >> 16) as u8, (v >> 8) as u8, v as u8))
 }
 
-/// Omarchy's theme: `colors.toml` and `light.mode` in
-/// `~/.local/state/omarchy/current/theme`.
+/// A desktop's current theme: its colors and whether it is light.
+#[cfg_attr(not(target_os = "linux"), allow(dead_code))]
+struct DesktopTheme {
+    desktop: crate::desktop::Desktop,
+    palette: Palette,
+    light: bool,
+}
+
+/// Kaizian's or Omarchy's current theme: `colors.toml` (and Omarchy's
+/// `light.mode`) in `~/.local/state/<desktop>/current/theme`.
 #[cfg(target_os = "linux")]
-mod omarchy {
-    use super::Palette;
-    use crate::AppWindow;
+mod desktop_theme {
+    use super::{DesktopTheme, Palette};
+    use crate::{AppWindow, desktop::Desktop};
     use notify::{RecursiveMode, Watcher};
     use slint::ComponentHandle;
     use std::{path::PathBuf, sync::mpsc, time::Duration};
 
-    fn current() -> Option<PathBuf> {
-        // omarchy-theme-set uses $HOME/.local/state, not $XDG_STATE_HOME.
-        std::env::var_os("HOME")
-            .map(|home| PathBuf::from(home).join(".local/state/omarchy/current"))
-            .filter(|dir| dir.is_dir())
+    /// The desktop whose theme state exists, Kaizian's first: only a machine
+    /// that ran it has its folder.
+    fn current() -> Option<(Desktop, PathBuf)> {
+        let home = PathBuf::from(std::env::var_os("HOME")?);
+        [Desktop::Kaizian, Desktop::Omarchy]
+            .into_iter()
+            .map(|desktop| (desktop, desktop.state_dir(&home)))
+            .find(|(_, dir)| dir.is_dir())
     }
 
-    /// The colors and whether the theme is light; None without Omarchy.
-    pub fn read() -> Option<(Palette, bool)> {
-        let theme = current()?.join("theme");
+    /// The theme; None without Kaizian or Omarchy.
+    pub fn read() -> Option<DesktopTheme> {
+        let (desktop, current) = current()?;
+        let theme = current.join("theme");
         let text = std::fs::read_to_string(theme.join("colors.toml")).ok()?;
-        Some((Palette::parse(&text), theme.join("light.mode").exists()))
+        let table: toml::Table = text.parse().unwrap_or_default();
+        Some(DesktopTheme {
+            desktop,
+            palette: Palette::from_table(&table),
+            light: super::theme_is_light(&table, theme.join("light.mode").exists()),
+        })
     }
 
     /// Calls `changed` on the UI thread after each theme switch.
     pub fn follow(
         app: &AppWindow,
-        changed: impl Fn(&AppWindow, Option<(Palette, bool)>) + Send + Clone + 'static,
+        changed: impl Fn(&AppWindow, Option<DesktopTheme>) + Send + Clone + 'static,
     ) {
-        let Some(current) = current() else { return };
+        let Some((_, current)) = current() else { return };
         let theme_dir = current.join("theme");
         let ui = app.as_weak();
-        // omarchy-theme-set replaces the whole theme directory (rm -rf, then
-        // mv), so watch its parent and reload once the swap has settled.
+        // kaizian-theme-set and omarchy-theme-set replace the whole theme
+        // directory (rm -rf, then mv), so watch its parent and reload once the
+        // swap has settled.
         std::thread::spawn(move || {
             let (tx, rx) = mpsc::channel();
             let mut watcher = match notify::recommended_watcher(tx) {
@@ -473,15 +517,15 @@ mod omarchy {
 }
 
 #[cfg(not(target_os = "linux"))]
-mod omarchy {
-    use super::Palette;
+mod desktop_theme {
+    use super::DesktopTheme;
     use crate::AppWindow;
 
-    pub fn read() -> Option<(Palette, bool)> {
+    pub fn read() -> Option<DesktopTheme> {
         None
     }
 
-    pub fn follow(_: &AppWindow, _: impl Fn(&AppWindow, Option<(Palette, bool)>)) {}
+    pub fn follow(_: &AppWindow, _: impl Fn(&AppWindow, Option<DesktopTheme>)) {}
 }
 
 /// The desktop's light or dark preference (System mode), from the XDG
@@ -639,6 +683,20 @@ foreground = "not a color""##,
         let lit = light(&dark);
         assert_eq!(lit.bg_b1, rgb(0xe7e7e7));
         assert_eq!(lit.volume_low, dark.volume_low, "volume colors stay");
+    }
+
+    #[test]
+    fn light_or_dark_as_kaizian_decides() {
+        let table = |text: &str| -> toml::Table { text.parse().unwrap() };
+        // Kaizian's themes say so with `mode`; it wins over everything else.
+        assert!(theme_is_light(&table("mode = \"light\"\nbackground = \"#000000\""), false));
+        assert!(!theme_is_light(&table("mode = \"dark\""), true));
+        assert!(theme_is_light(&table("theme_type = \"Light\""), false));
+        // Omarchy's light.mode file, then the background's brightness.
+        assert!(theme_is_light(&table("background = \"#101010\""), true));
+        assert!(theme_is_light(&table("background = \"#f2efe6\""), false));
+        assert!(!theme_is_light(&table("background = \"#16242d\""), false));
+        assert!(!theme_is_light(&table(""), false));
     }
 
     #[test]

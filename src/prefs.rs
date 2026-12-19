@@ -70,8 +70,10 @@ pub struct Prefs {
     pub mode: Mode,
     /// "#rrggbb".
     pub accent: String,
-    /// Take Omarchy's colors (only offered where it is installed).
-    pub omarchy: bool,
+    /// Take Kaizian's or Omarchy's theme colors (only offered where one is
+    /// installed). Saved as `omarchy` before Kaizian was known.
+    #[serde(alias = "omarchy")]
+    pub desktop_theme: bool,
     // General: diagnostics (libVLC options, so from the next start)
     pub log: bool,
     pub log_file: String,
@@ -126,7 +128,7 @@ impl Default for Prefs {
             onboarded: false,
             mode: Mode::System,
             accent: "#d37918".into(),
-            omarchy: true,
+            desktop_theme: true,
             log: false,
             log_file: default_log_file(),
             log_level: LogLevel::Errors,
