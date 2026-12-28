@@ -587,7 +587,7 @@ msgstr "Системная"
 
 #: ui/onboarding.slint:427 src/preferences.rs:159
 msgid "Use Kaizian theme colors"
-msgstr ""
+msgstr "Использовать цвета темы Kaizian"
 
 #: ui/onboarding.slint:427 src/preferences.rs:164
 msgid "Use Omarchy theme colors"
@@ -599,7 +599,7 @@ msgstr "Вместо этого выберите тему и цвет здесь
 
 #: ui/onboarding.slint:433
 msgid "Colors follow your Kaizian theme"
-msgstr ""
+msgstr "Цвета соответствуют теме Kaizian"
 
 #: ui/onboarding.slint:434
 msgid "Colors follow your Omarchy theme"
@@ -1579,6 +1579,8 @@ msgid ""
 "Take the colors and light or dark mode of your Kaizian theme, and follow it "
 "when the theme changes."
 msgstr ""
+"Использовать цвета и светлый или тёмный режим темы Kaizian и автоматически "
+"применять их при смене темы."
 
 #: src/preferences.rs:165
 msgid ""
@@ -2539,7 +2541,7 @@ msgstr "эта копия была установлена не из официа
 
 #: src/update.rs:604
 msgid "Kaizian updates this copy"
-msgstr ""
+msgstr "Эта копия обновляется через Kaizian"
 
 #. Keep each {} or {n}: it stands for a value.
 #: src/update.rs:609
@@ -2558,7 +2560,7 @@ msgstr "не удалось запустить {}: {}"
 #. Keep each {} or {n}: it stands for a value.
 #: src/update.rs:697
 msgid "Ferricone {} comes from Kaizian, which brings its updates."
-msgstr ""
+msgstr "Ferricone {} получена из Kaizian, который доставляет её обновления."
 
 #: src/update.rs:699
 msgid "Update"
@@ -2652,24 +2654,24 @@ msgstr[2] "{n} дней назад"
 
 #: src/video_fx.rs:416
 msgid "Fit to Window"
-msgstr ""
+msgstr "Вписать в окно"
 
 #: src/video_fx.rs:417
 msgid "1:4 Quarter"
-msgstr ""
+msgstr "1:4 (четверть)"
 
 #: src/video_fx.rs:418
 msgid "1:2 Half"
-msgstr ""
+msgstr "1:2 (половина)"
 
 #: src/video_fx.rs:419
 msgid "1:1 Original"
-msgstr ""
+msgstr "1:1 (оригинал)"
 
 #: src/video_fx.rs:420
 msgid "2:1 Double"
-msgstr ""
+msgstr "2:1 (двойной)"
 
 #: src/video_fx.rs:426
 msgid "Default"
-msgstr ""
+msgstr "По умолчанию"
